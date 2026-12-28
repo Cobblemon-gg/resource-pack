@@ -1,0 +1,44 @@
+{
+  "portraitScale": 0.32,
+  "portraitTranslation": [
+    -1.48,
+    1.71,
+    0
+  ],
+  "profileScale": 0.14,
+  "profileTranslation": [
+    -0.23,
+    1.7,
+    0.14
+  ],
+  "poses": {
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "animations": [
+        "q.bedrock('atlas_video_games_eternatus_eternamax_eternamax_eternatus', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.bedrock('atlas_video_games_eternatus_eternamax_eternamax_eternatus', 'ground_walk')"
+      ]
+    }
+  },
+  "rootBone": "eternamax_eternatus",
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_video_games_eternatus_eternamax_eternamax_eternatus', 'cry')",
+    "faint": "q.bedrock_stateful('atlas_video_games_eternatus_eternamax_eternamax_eternatus', 'faint')"
+  }
+}

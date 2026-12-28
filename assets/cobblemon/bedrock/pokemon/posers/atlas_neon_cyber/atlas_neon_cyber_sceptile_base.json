@@ -1,0 +1,51 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_neon_cyber_sceptile', 'cry')"
+  },
+  "portraitScale": 2.27,
+  "portraitTranslation": [
+    -0.69,
+    2.22,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_neon_cyber_sceptile', 'ground_idle')"
+      ],
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_neon_cyber_sceptile', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_neon_cyber_sceptile', 'ground_idle')",
+        "q.biped_walk(0.6, 0.9, 'leg_left', 'leg_right')"
+      ],
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_neon_cyber_sceptile', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.63,
+  "profileTranslation": [
+    0.06,
+    0.91,
+    0
+  ],
+  "rootBone": "sceptile"
+}

@@ -1,0 +1,57 @@
+{
+  "portraitScale": 0.8,
+  "portraitTranslation": [
+    -1,
+    2.7,
+    0
+  ],
+  "profileScale": 0.34,
+  "profileTranslation": [
+    0.0,
+    1.3,
+    0
+  ],
+  "rootBone": "gmax_orbeetle",
+  "poses": {
+    "standing": {
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "HOVER",
+        "PROFILE",
+        "PORTRAIT"
+      ],
+      "transformTicks": 10,
+      "condition": "!q.in_battle",
+      "animations": [
+        "q.bedrock('atlas_sweet_tooth_orbeetle_gmax_gmaxorbeetle', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK",
+        "SWIM",
+        "FLY"
+      ],
+      "transformTicks": 10,
+      "animations": [
+        "q.bedrock('atlas_sweet_tooth_orbeetle_gmax_gmaxorbeetle', 'ground_walk')"
+      ]
+    },
+    "battle_idle": {
+      "poseName": "battle_idle",
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "HOVER"
+      ],
+      "transformTicks": 10,
+      "condition": "q.in_battle",
+      "animations": [
+        "q.bedrock('atlas_sweet_tooth_orbeetle_gmax_gmaxorbeetle', 'ground_walk')"
+      ]
+    }
+  }
+}

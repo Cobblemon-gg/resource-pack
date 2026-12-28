@@ -1,0 +1,476 @@
+{
+  "species": "cobblemon:eternatus",
+  "order": 1040,
+  "variations": [
+    {
+      "aspects": [
+        "video-games"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_base.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_base",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternatus_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/atlas_skin_layers/eternatus_video_games_parts.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('eternamax') && !q.has_aspect('gigantamax') && !q.has_aspect('gmax') && !q.has_aspect('mega') && !q.has_aspect('mega-x') && !q.has_aspect('mega-y') && !q.has_aspect('mega-z') && !q.has_aspect('mega_z')"
+    },
+    {
+      "aspects": [
+        "video-games",
+        "shiny"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_base.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_base",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternatus_shiny_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/atlas_skin_layers/eternatus_video_games_parts_shiny.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('eternamax') && !q.has_aspect('gigantamax') && !q.has_aspect('gmax') && !q.has_aspect('mega') && !q.has_aspect('mega-x') && !q.has_aspect('mega-y') && !q.has_aspect('mega-z') && !q.has_aspect('mega_z')"
+    },
+    {
+      "aspects": [
+        "video-games-aura1"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_base_aura1.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_base",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternatus_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/atlas_skin_layers/eternatus_video_games_parts.png"
+        },
+        {
+          "name": "aura",
+          "enabled": true,
+          "emissive": true,
+          "translucent": true,
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_1.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_2.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_3.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_4.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_5.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_6.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_7.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_8.png"
+            ],
+            "fps": 10,
+            "loop": true
+          }
+        }
+      ],
+      "condition": "!q.has_aspect('eternamax') && !q.has_aspect('gigantamax') && !q.has_aspect('gmax') && !q.has_aspect('mega') && !q.has_aspect('mega-x') && !q.has_aspect('mega-y') && !q.has_aspect('mega-z') && !q.has_aspect('mega_z')"
+    },
+    {
+      "aspects": [
+        "video-games-aura1",
+        "shiny"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_base_aura1.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_base",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternatus_shiny_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/atlas_skin_layers/eternatus_video_games_parts_shiny.png"
+        },
+        {
+          "name": "aura",
+          "enabled": true,
+          "emissive": true,
+          "translucent": true,
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_1.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_2.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_3.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_4.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_5.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_6.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_7.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_8.png"
+            ],
+            "fps": 10,
+            "loop": true
+          }
+        }
+      ],
+      "condition": "!q.has_aspect('eternamax') && !q.has_aspect('gigantamax') && !q.has_aspect('gmax') && !q.has_aspect('mega') && !q.has_aspect('mega-x') && !q.has_aspect('mega-y') && !q.has_aspect('mega-z') && !q.has_aspect('mega_z')"
+    },
+    {
+      "aspects": [
+        "video-games-aura2"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_base_aura2.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_base",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternatus_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/atlas_skin_layers/eternatus_video_games_parts.png"
+        },
+        {
+          "name": "aura",
+          "enabled": true,
+          "emissive": true,
+          "translucent": true,
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_1.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_2.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_3.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_4.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_5.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_6.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_7.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_8.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_9.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_10.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_11.png"
+            ],
+            "fps": 10,
+            "loop": true
+          }
+        }
+      ],
+      "condition": "!q.has_aspect('eternamax') && !q.has_aspect('gigantamax') && !q.has_aspect('gmax') && !q.has_aspect('mega') && !q.has_aspect('mega-x') && !q.has_aspect('mega-y') && !q.has_aspect('mega-z') && !q.has_aspect('mega_z')"
+    },
+    {
+      "aspects": [
+        "video-games-aura2",
+        "shiny"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_base_aura2.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_base",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternatus_shiny_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/atlas_skin_layers/eternatus_video_games_parts_shiny.png"
+        },
+        {
+          "name": "aura",
+          "enabled": true,
+          "emissive": true,
+          "translucent": true,
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_1.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_2.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_3.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_4.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_5.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_6.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_7.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_8.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_9.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_10.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_11.png"
+            ],
+            "fps": 10,
+            "loop": true
+          }
+        }
+      ],
+      "condition": "!q.has_aspect('eternamax') && !q.has_aspect('gigantamax') && !q.has_aspect('gmax') && !q.has_aspect('mega') && !q.has_aspect('mega-x') && !q.has_aspect('mega-y') && !q.has_aspect('mega-z') && !q.has_aspect('mega_z')"
+    },
+    {
+      "aspects": [
+        "eternamax",
+        "video-games"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_eternamax.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_eternamax",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternamax_eternatus_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "eternamax",
+        "video-games",
+        "shiny"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_eternamax.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_eternamax",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternamax_eternatus_shiny_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "eternamax",
+        "video-games-aura1"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_eternamax_aura1.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_eternamax",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternamax_eternatus_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        },
+        {
+          "name": "aura",
+          "enabled": true,
+          "emissive": true,
+          "translucent": true,
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_1.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_2.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_3.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_4.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_5.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_6.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_7.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_8.png"
+            ],
+            "fps": 10,
+            "loop": true
+          }
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "eternamax",
+        "video-games-aura1",
+        "shiny"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_eternamax_aura1.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_eternamax",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternamax_eternatus_shiny_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        },
+        {
+          "name": "aura",
+          "enabled": true,
+          "emissive": true,
+          "translucent": true,
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_1.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_2.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_3.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_4.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_5.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_6.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_7.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_1_8.png"
+            ],
+            "fps": 10,
+            "loop": true
+          }
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "eternamax",
+        "video-games-aura2"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_eternamax_aura2.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_eternamax",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternamax_eternatus_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        },
+        {
+          "name": "aura",
+          "enabled": true,
+          "emissive": true,
+          "translucent": true,
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_1.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_2.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_3.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_4.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_5.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_6.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_7.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_8.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_9.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_10.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_11.png"
+            ],
+            "fps": 10,
+            "loop": true
+          }
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "eternamax",
+        "video-games-aura2",
+        "shiny"
+      ],
+      "model": "cobblemon:atlas_video_games_eternatus_eternamax_aura2.geo",
+      "poser": "cobblemon:atlas_video_games_eternatus_eternamax",
+      "texture": "cobblemon:textures/pokemon/atlas_video_games/eternatus/eternamax_eternatus_shiny_game.png",
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        },
+        {
+          "name": "aura",
+          "enabled": true,
+          "emissive": true,
+          "translucent": true,
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_1.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_2.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_3.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_4.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_5.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_6.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_7.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_8.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_9.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_10.png",
+              "cobblemon:textures/pokemon/atlas_video_games/auras/ef_skin_game_1024x1024_2_11.png"
+            ],
+            "fps": 10,
+            "loop": true
+          }
+        }
+      ]
+    }
+  ]
+}

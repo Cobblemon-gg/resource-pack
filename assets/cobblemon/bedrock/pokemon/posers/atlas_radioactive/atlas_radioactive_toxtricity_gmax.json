@@ -1,0 +1,69 @@
+{
+  "head": "head",
+  "portraitScale": 1,
+  "portraitTranslation": [
+    0,
+    0,
+    0
+  ],
+  "profileScale": 0.5,
+  "profileTranslation": [
+    -0.32,
+    1,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "poseTypes": [
+        "STAND"
+      ],
+      "isBattle": true,
+      "isTouchingWater": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('atlas_radioactive_toxtricity_gmax_toxtricitygmax', 'cry', q.curve('symmetrical_wide'))"
+      },
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_radioactive_toxtricity_gmax_toxtricitygmax', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_toxtricity_gmax_toxtricitygmax', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "PROFILE",
+        "PORTRAIT",
+        "NONE",
+        "HOVER",
+        "FLY"
+      ],
+      "isBattle": false,
+      "animations": [
+        "look",
+        "q.bedrock('atlas_radioactive_toxtricity_gmax_toxtricitygmax', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_toxtricity_gmax_toxtricitygmax', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "look",
+        "q.bedrock('atlas_radioactive_toxtricity_gmax_toxtricitygmax', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_toxtricity_gmax_toxtricitygmax', 'blink')"
+      ]
+    }
+  },
+  "rootBone": "toxtricity"
+}

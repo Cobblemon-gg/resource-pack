@@ -1,0 +1,85 @@
+{
+  "head": "neck5",
+  "portraitScale": 1,
+  "portraitTranslation": [
+    0,
+    1,
+    0
+  ],
+  "profileScale": 0.7,
+  "profileTranslation": [
+    0,
+    1,
+    0
+  ],
+  "animations": {
+    "faint": "q.bedrock_primary('atlas_steampunk_silvally_silvally', 'faint', q.curve('one'))",
+    "cry": "q.bedrock_stateful('atlas_steampunk_silvally_silvally', 'cry')",
+    "physical": "q.bedrock_primary('atlas_steampunk_silvally_silvally', 'physical', q.curve('symmetrical_wide'))",
+    "special": "q.bedrock_primary('atlas_steampunk_silvally_silvally', 'special', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_stateful('atlas_steampunk_silvally_silvally', 'cry', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": [
+        "STAND"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('neck5', 1, 1, 45, -45, 70, -70)",
+        "q.bedrock('atlas_steampunk_silvally_silvally', 'battle_idle')"
+      ]
+    },
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": false,
+      "animations": [
+        "q.look('neck5')",
+        "q.bedrock('atlas_steampunk_silvally_silvally', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_steampunk_silvally_silvally', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('neck5')",
+        "q.bedrock('atlas_steampunk_silvally_silvally', 'ground_walk')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_steampunk_silvally_silvally', 'blink')"
+      ]
+    },
+    "float": {
+      "poseTypes": [
+        "FLOAT"
+      ],
+      "animations": [
+        "q.bedrock('atlas_steampunk_silvally_silvally', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_steampunk_silvally_silvally', 'blink')"
+      ]
+    },
+    "swim": {
+      "poseTypes": [
+        "SWIM"
+      ],
+      "animations": [
+        "q.bedrock('atlas_steampunk_silvally_silvally', 'ground_walk')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_steampunk_silvally_silvally', 'blink')"
+      ]
+    }
+  },
+  "rootBone": "silvally"
+}

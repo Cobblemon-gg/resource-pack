@@ -4,23 +4,29 @@
   "variations": [
     {
       "aspects": [],
-      "poser": "cobblemon:froslass",
-      "model": "cobblemon:froslass.geo",
-      "texture": "cobblemon:textures/pokemon/megas/0478_froslass/froslass.png",
-      "layers": [
-	  {
-        }
-		]
+      "model": "cobblemon:atlas_mod18_froslass.geo",
+      "poser": "cobblemon:atlas_mod18_froslass",
+      "texture": "cobblemon:textures/pokemon/atlas_mod18/atlas_mod18_froslass.png",
+      "layers": []
     },
     {
       "aspects": [
         "shiny"
       ],
-      "texture": "cobblemon:textures/pokemon/megas/0478_froslass/froslass_shiny.png",
+      "texture": "cobblemon:textures/pokemon/atlas_mod18/atlas_mod18_froslass_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
       "layers": [
-	   {
+        {
+          "name": "alpha_eyes",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/atlas_mod18/atlas_mod18_froslass_alpha.png"
         }
-	  ]
+      ],
+      "condition": "!q.has_aspect('christmas') && !q.has_aspect('galaxy') && !q.has_aspect('golden') && !q.has_aspect('mega') && !q.has_aspect('plushie2')"
     }
   ]
 }

@@ -1,0 +1,52 @@
+{
+  "portraitScale": 1.9,
+  "portraitTranslation": [
+    -0.41,
+    2.3,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_radioactive_toxtricity_toxtricity_amped', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_radioactive_toxtricity_toxtricity_amped', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_radioactive_toxtricity_toxtricity_amped', 'ground_idle')",
+        "q.biped_walk(1, 1, 'leg_left', 'leg_right')",
+        "q.bimanual_swing(1, 1, 'arm_left1', 'arm_right1')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ]
+    }
+  },
+  "profileScale": 0.53,
+  "profileTranslation": [
+    0,
+    0.99,
+    0
+  ],
+  "rootBone": "toxtricity"
+}

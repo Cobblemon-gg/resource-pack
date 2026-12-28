@@ -1,0 +1,158 @@
+{
+  "animations": {},
+  "firstPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.45,
+      0
+    ]
+  },
+  "portraitScale": 1.6,
+  "portraitTranslation": [
+    -0.2,
+    0.37,
+    0.0
+  ],
+  "poses": {
+    "fly": {
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'air_fly')",
+        {
+          "animation": "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'ride_air_fly')",
+          "condition": "q.is_ridden"
+        }
+      ],
+      "condition": "!q.is_gliding",
+      "poseTypes": [
+        "FLY"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_heracross_mega_heracross', 'blink')"
+      ]
+    },
+    "glide": {
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'air_fly')",
+        "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'ride_dive')",
+        {
+          "animation": "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'ride_air_fly')",
+          "condition": "q.is_ridden"
+        }
+      ],
+      "condition": "q.is_gliding",
+      "poseTypes": [
+        "FLY"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_heracross_mega_heracross', 'blink')"
+      ]
+    },
+    "hover": {
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'air_idle')"
+      ],
+      "poseTypes": [
+        "HOVER"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_heracross_mega_heracross', 'blink')"
+      ]
+    },
+    "jump": {
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'ride_jump')"
+      ],
+      "condition": "q.in_air",
+      "poseTypes": [
+        "STAND",
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_heracross_mega_heracross', 'blink')"
+      ],
+      "transformTicks": 3,
+      "transformToTicks": 3
+    },
+    "running": {
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'ground_run')",
+        {
+          "animation": "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'ride_ground_run')",
+          "condition": "q.is_ridden"
+        }
+      ],
+      "condition": "!q.in_air && q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_heracross_mega_heracross', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'ground_idle')"
+      ],
+      "condition": "!q.in_air",
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_heracross_mega_heracross', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'ground_walk')",
+        {
+          "animation": "q.bedrock('atlas_halloween_2026_heracross_mega_heracross', 'ride_ground_run')",
+          "condition": "q.is_ridden"
+        }
+      ],
+      "condition": "!q.in_air && !q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_heracross_mega_heracross', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.7,
+  "profileTranslation": [
+    -0.02,
+    0.64,
+    0.0
+  ],
+  "rootBone": "heracross",
+  "thirdPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.4,
+      0
+    ],
+    "seat_1_reverse": [
+      0,
+      0.4,
+      0
+    ]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [
+      0,
+      0.4,
+      0
+    ],
+    "seat_1_reverse": [
+      0,
+      0.4,
+      0
+    ]
+  }
+}

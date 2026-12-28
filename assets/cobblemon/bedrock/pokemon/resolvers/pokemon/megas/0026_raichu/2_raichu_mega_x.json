@@ -3,26 +3,35 @@
   "order": 2,
   "variations": [
     {
-      "aspects": ["mega-x"],
-      "model": "cobblemon:raichu_mega_x.geo",
-      "poser": "cobblemon:raichu_mega_x",
-      "texture": "cobblemon:textures/pokemon/megas/0026_raichu/raichu_mega_x.png",
+      "aspects": [
+        "mega-x"
+      ],
+      "model": "cobblemon:atlas_mod18_raichu_mega_x.geo",
+      "poser": "cobblemon:atlas_mod18_raichu_mega_x",
+      "texture": "cobblemon:textures/pokemon/atlas_mod18/atlas_mod18_raichu_mega_x.png",
       "layers": [
         {
           "name": "emissive",
-          "texture": "cobblemon:textures/pokemon/megas/0026_raichu/blank.png",
-          "emissive": false
+          "texture": "cobblemon:textures/pokemon/atlas_mod18/atlas_mod18_raichu_mega_x_emissive.png",
+          "emissive": true,
+          "translucent": true,
+          "translucent_cull": true
         }
       ]
     },
     {
-      "aspects": ["mega-x", "shiny"],
-      "texture": "cobblemon:textures/pokemon/megas/0026_raichu/raichu_mega_x_shiny.png",
+      "aspects": [
+        "mega-x",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/atlas_mod18/atlas_mod18_raichu_mega_x_shiny.png",
       "layers": [
         {
           "name": "emissive",
-          "texture": "cobblemon:textures/pokemon/megas/0026_raichu/blank.png",
-          "emissive": false
+          "texture": "cobblemon:textures/pokemon/atlas_mod18/atlas_mod18_raichu_mega_x_shiny_emissive.png",
+          "emissive": true,
+          "translucent": true,
+          "translucent_cull": true
         }
       ]
     }
