@@ -13,14 +13,14 @@
           "enabled": false
         }
       ],
-      "condition": "!q.has_aspect('hisuian')"
+      "condition": "!q.has_aspect('hisuian') && !q.has_aspect('plushie')"
     },
     {
       "aspects": [
         "shiny"
       ],
       "texture": "cobblemon:textures/pokemon/atlas_sweep18/0058_growlithe/growlithe_shiny.png",
-      "condition": "!q.has_aspect('hisuian')"
+      "condition": "!q.has_aspect('hisuian') && !q.has_aspect('plushie')"
     },
     {
       "aspects": [
@@ -33,7 +33,7 @@
           "emissive": true
         }
       ],
-      "condition": "!q.has_aspect('hisuian')"
+      "condition": "!q.has_aspect('hisuian') && !q.has_aspect('plushie')"
     }
   ]
 }

@@ -1,0 +1,151 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_riolu', 'cry')"
+  },
+  "portraitScale": 2.25,
+  "portraitTranslation": [
+    -0.14,
+    0.5,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_riolu', 'battle_idle')",
+        {
+          "animation": "q.bedrock('atlas_c182_riolu', 'hold_item')",
+          "condition": "q.is_holding_item"
+        }
+      ],
+      "isBattle": true,
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_riolu', 'blink')"
+      ]
+    },
+    "running": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_riolu', 'ground_run')",
+        {
+          "animation": "q.bedrock('atlas_c182_riolu', 'hold_item')",
+          "condition": "q.is_holding_item"
+        }
+      ],
+      "condition": "q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_riolu', 'blink')"
+      ]
+    },
+    "shoulder_left": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_riolu', 'shoulder_left')"
+      ],
+      "poseTypes": [
+        "SHOULDER_LEFT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_riolu', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [
+            -5,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "shoulder_right": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_riolu', 'shoulder_right')"
+      ],
+      "poseTypes": [
+        "SHOULDER_RIGHT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_riolu', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [
+            5,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_riolu', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_riolu', 'ground_idle')",
+        {
+          "animation": "q.bedrock('atlas_c182_riolu', 'hold_item')",
+          "condition": "q.is_holding_item"
+        }
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_riolu', 'blink')",
+        "q.bedrock_quirk('atlas_c182_riolu', 'idle_quirk')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_riolu', 'ground_walk')",
+        {
+          "animation": "q.bedrock('atlas_c182_riolu', 'hold_item')",
+          "condition": "q.is_holding_item"
+        }
+      ],
+      "condition": "!q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_riolu', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.68,
+  "profileTranslation": [
+    0,
+    0.74,
+    0
+  ],
+  "rootBone": "riolu"
+}

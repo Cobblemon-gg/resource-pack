@@ -1,0 +1,75 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_steampunk_probopass_probopass', 'cry')",
+    "faint": "q.bedrock_primary('atlas_steampunk_probopass_probopass', 'faint', q.curve('one'))",
+    "physical": "q.bedrock_primary('atlas_steampunk_probopass_probopass', 'physical', 'look', q.curve('symmetrical'))",
+    "recoil": "q.bedrock_stateful('atlas_steampunk_probopass_probopass', 'recoil')",
+    "special": "q.bedrock_primary('atlas_steampunk_probopass_probopass', 'special', 'look', q.curve('symmetrical'))",
+    "status": "q.bedrock_primary('atlas_steampunk_probopass_probopass', 'status', q.curve('symmetrical'))"
+  },
+  "portraitScale": 1,
+  "portraitTranslation": [
+    0,
+    0.425,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.bedrock('atlas_steampunk_probopass_probopass', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('atlas_steampunk_probopass_probopass', 'battle_cry', q.curve('symmetrical'))"
+      },
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_steampunk_probopass_probopass', 'blink')"
+      ]
+    },
+    "sleeping": {
+      "animations": [
+        "q.bedrock('atlas_steampunk_probopass_probopass', 'sleep')"
+      ],
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_steampunk_probopass_probopass', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.bedrock('atlas_steampunk_probopass_probopass', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_steampunk_probopass_probopass', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_steampunk_probopass_probopass', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ]
+    }
+  },
+  "profileScale": 0.75,
+  "profileTranslation": [
+    0,
+    0.7,
+    0
+  ],
+  "rootBone": "probopass"
+}

@@ -1,0 +1,159 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_pikachu_cap', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_pikachu_cap', 'faint', q.curve('one'))",
+    "physical": "q.bedrock_primary('atlas_c182_pikachu_cap', 'physical', q.curve('symmetrical_wide'))",
+    "recoil": "q.bedrock_stateful('atlas_c182_pikachu_cap', 'recoil')",
+    "special": "q.bedrock_primary('atlas_c182_pikachu_cap', 'special', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_primary('atlas_c182_pikachu_cap', 'status', q.curve('symmetrical_wide'))",
+    "volttackle": "q.bedrock_primary('atlas_c182_pikachu_cap', 'volttackle', q.curve('symmetrical_wide'))"
+  },
+  "portraitScale": 2.1,
+  "portraitTranslation": [
+    -0.21,
+    -0.15,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pikachu_cap', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "isTouchingWater": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('atlas_c182_pikachu_cap', 'battle_cry', q.curve('symmetrical_wide'))"
+      },
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pikachu_cap', 'blink')",
+        "q.bedrock_quirk('atlas_c182_pikachu_cap', q.array('battle_quirk1','battle_quirk2'), 20, 60, 1)"
+      ]
+    },
+    "shoulder_left": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pikachu_cap', 'shoulder_left')"
+      ],
+      "poseTypes": [
+        "SHOULDER_LEFT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pikachu_cap', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [
+            -6,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "shoulder_right": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pikachu_cap', 'shoulder_right')"
+      ],
+      "poseTypes": [
+        "SHOULDER_RIGHT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pikachu_cap', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [
+            6,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_pikachu_cap', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pikachu_cap', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pikachu_cap', 'blink')",
+        "q.bedrock_quirk('atlas_c182_pikachu_cap', q.array('look_quirk','surprisedquirk'), 20, 60, 1)"
+      ]
+    },
+    "surface-float": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pikachu_cap', 'surfacewater_idle')"
+      ],
+      "isBattle": false,
+      "isTouchingWater": true,
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pikachu_cap', 'blink')"
+      ]
+    },
+    "surface-swim": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pikachu_cap', 'surfacewater_swim')"
+      ],
+      "isTouchingWater": true,
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pikachu_cap', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pikachu_cap', 'ground_walk')"
+      ],
+      "isTouchingWater": false,
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pikachu_cap', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.65,
+  "profileTranslation": [
+    0.0,
+    0.77,
+    0.0
+  ],
+  "rootBone": "pikachu"
+}

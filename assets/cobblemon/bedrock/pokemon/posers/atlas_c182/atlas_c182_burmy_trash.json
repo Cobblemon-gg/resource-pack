@@ -1,0 +1,49 @@
+{
+  "animations": {},
+  "portraitScale": 2.31,
+  "portraitTranslation": [
+    -0.05,
+    -0.05,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('body', 1, 1, 0, 0, 45, -45)",
+        "q.bedrock('atlas_c182_burmy_trash', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "HOVER",
+        "PORTRAIT",
+        "PROFILE",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_burmy_trash', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('body', 1, 1, 0, 0, 45, -45)",
+        "q.bedrock('atlas_c182_burmy_trash', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM",
+        "FLY"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_burmy_trash', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 1,
+  "profileTranslation": [
+    0,
+    0.5,
+    0
+  ],
+  "rootBone": "burmy_trash"
+}

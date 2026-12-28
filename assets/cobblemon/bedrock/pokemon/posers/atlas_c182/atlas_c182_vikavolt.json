@@ -1,0 +1,85 @@
+{
+  "animations": {},
+  "portraitScale": 1.58,
+  "portraitTranslation": [
+    -0.41,
+    -0.55,
+    0
+  ],
+  "poses": {
+    "fly": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.bedrock('atlas_c182_vikavolt', 'air_fly')",
+        {
+          "animation": "q.bedrock('atlas_c182_vikavolt', 'hold_item')",
+          "condition": "q.is_holding_item"
+        }
+      ],
+      "poseTypes": [
+        "FLY"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_vikavolt', 'blink')"
+      ]
+    },
+    "hover": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.bedrock('atlas_c182_vikavolt', 'air_idle')",
+        {
+          "animation": "q.bedrock('atlas_c182_vikavolt', 'hold_item')",
+          "condition": "q.is_holding_item"
+        }
+      ],
+      "poseTypes": [
+        "HOVER",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_vikavolt', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.bedrock('atlas_c182_vikavolt', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_vikavolt', 'blink')"
+      ],
+      "transitions": {
+        "fly": "q.bedrock_primary('atlas_c182_vikavolt', 'air_transition',  q.curve('one'))",
+        "hover": "q.bedrock_primary('atlas_c182_vikavolt', 'air_transition',  q.curve('one'))"
+      }
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_c182_vikavolt', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_vikavolt', 'blink')"
+      ],
+      "transitions": {
+        "fly": "q.bedrock_primary('atlas_c182_vikavolt', 'air_transition',  q.curve('one'))",
+        "hover": "q.bedrock_primary('atlas_c182_vikavolt', 'air_transition',  q.curve('one'))"
+      }
+    }
+  },
+  "profileScale": 0.49,
+  "profileTranslation": [
+    0,
+    0.75,
+    0
+  ],
+  "rootBone": "vikavolt"
+}

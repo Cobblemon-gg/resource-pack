@@ -1,0 +1,49 @@
+{
+  "order": 1001,
+  "species": "cobblemon:oddish",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "name": "emissive",
+          "enabled": false
+        }
+      ],
+      "model": "cobblemon:atlas_c182_oddish.geo",
+      "poser": "cobblemon:atlas_c182_oddish",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0043_oddish/oddish.png",
+      "condition": "!q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0043_oddish/oddish_shiny.png",
+      "condition": "!q.has_aspect('plushie')",
+      "layers": [
+        {
+          "name": "emissive",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0043_oddish/oddish_alpha.png"
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('plushie')"
+    }
+  ]
+}

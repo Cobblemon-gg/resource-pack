@@ -1,0 +1,72 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_braixen', 'cry')"
+  },
+  "portraitScale": 1.98,
+  "portraitTranslation": [
+    -0.14,
+    1.46,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_braixen', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseName": "battle-standing",
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_braixen', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_braixen', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_braixen', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_braixen', 'ground_walk')"
+      ],
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_braixen', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "wand"
+        }
+      ]
+    }
+  },
+  "profileScale": 0.61,
+  "profileTranslation": [
+    0.02,
+    0.9,
+    0
+  ],
+  "rootBone": "braixen"
+}

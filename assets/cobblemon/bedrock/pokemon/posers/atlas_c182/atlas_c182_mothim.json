@@ -1,0 +1,55 @@
+{
+  "animations": {},
+  "portraitScale": 2.18,
+  "portraitTranslation": [
+    -0.12,
+    -0.21,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_mothim', 'ground_idle')",
+        "q.sine_wing_flap(0.35, 0.35, 25, 'y', 'wing_upper_left', 'wing_upper_right')",
+        "q.sine_wing_flap(0.25, 0.35, 25, 'y', 'wing_lower_left', 'wing_lower_right')",
+        "q.sine_wing_flap(0.2, 0.35, 12.5, '-x', 'wing_lower_left', 'wing_lower_right')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "HOVER",
+        "PORTRAIT",
+        "PROFILE",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_mothim', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_mothim', 'ground_idle')",
+        "q.sine_wing_flap(0.35, 0.35, 25, 'y', 'wing_upper_left', 'wing_upper_right')",
+        "q.sine_wing_flap(0.25, 0.35, 25, 'y', 'wing_lower_left', 'wing_lower_right')",
+        "q.sine_wing_flap(0.2, 0.35, 12.5, '-x', 'wing_lower_left', 'wing_lower_right')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM",
+        "FLY"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_mothim', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.75,
+  "profileTranslation": [
+    0,
+    0.59,
+    0
+  ],
+  "rootBone": "mothim"
+}

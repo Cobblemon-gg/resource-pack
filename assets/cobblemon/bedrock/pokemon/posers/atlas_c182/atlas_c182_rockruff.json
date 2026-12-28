@@ -1,0 +1,50 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_rockruff', 'cry')"
+  },
+  "portraitScale": 2.31,
+  "portraitTranslation": [
+    -0.37,
+    -0.64,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_rockruff', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_rockruff', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_rockruff', 'ground_idle')",
+        "q.quadruped_walk(1, 1, 'leg_front_left', 'leg_front_right', 'leg_back_left', 'leg_back_right')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_rockruff', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.65,
+  "profileTranslation": [
+    -0.03,
+    0.79,
+    0
+  ],
+  "rootBone": "rockruff"
+}

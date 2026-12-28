@@ -1,0 +1,50 @@
+{
+  "portraitScale": 1.3,
+  "portraitTranslation": [
+    -0.7,
+    2.1,
+    0
+  ],
+  "profileScale": 0.45,
+  "profileTranslation": [
+    -0.1,
+    1.0,
+    0
+  ],
+  "rootBone": "blastoise",
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_new_year_2027_blastoise_gmax_anim_blastoisegmax', 'cry')",
+    "recoil": "q.bedrock_stateful('atlas_new_year_2027_blastoise_gmax_anim_blastoisegmax', 'recoil')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": [
+        "STAND",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_new_year_2027_blastoise_gmax_anim_blastoisegmax', 'battle_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_new_year_2027_blastoise_gmax_anim_blastoisegmax', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "NONE"
+      ],
+      "isBattle": false,
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_new_year_2027_blastoise_gmax_anim_blastoisegmax', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_new_year_2027_blastoise_gmax_anim_blastoisegmax', 'blink')"
+      ]
+    }
+  }
+}

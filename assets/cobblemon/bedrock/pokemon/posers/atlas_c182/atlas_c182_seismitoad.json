@@ -1,0 +1,58 @@
+{
+  "portraitScale": 1.35,
+  "portraitTranslation": [
+    -0.54,
+    0.93,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('neck_ai', 1, 1, 0, -15, 15, -15)",
+        "q.look('head_ai', 1, 1, 25, -45, 15, -15)",
+        "q.bedrock('atlas_c182_seismitoad', 'ground_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_seismitoad', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('neck_ai', 1, 1, 0, -15, 15, -15)",
+        "q.look('head_ai', 1, 1, 25, -45, 15, -15)",
+        "q.bedrock('atlas_c182_seismitoad', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_seismitoad', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_c182_seismitoad', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_seismitoad', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.68,
+  "profileTranslation": [
+    -0.1,
+    0.7,
+    0
+  ]
+}

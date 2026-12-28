@@ -1,0 +1,130 @@
+{
+  "portraitScale": 0.97,
+  "portraitTranslation": [
+    -1.43,
+    1.06,
+    0
+  ],
+  "profileScale": 0.37,
+  "profileTranslation": [
+    -0.07,
+    1.22,
+    0
+  ],
+  "rootBone": "drampa",
+  "firstPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.1,
+      0.5
+    ]
+  },
+  "thirdPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0,
+      0.5
+    ],
+    "seat_1_reverse": [
+      0,
+      0,
+      1
+    ]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [
+      0,
+      0,
+      0.5
+    ],
+    "seat_1_reverse": [
+      0,
+      0,
+      1
+    ]
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_sweet_tooth_drampa_base_drampa', 'cry')",
+    "recoil": "q.bedrock_stateful('atlas_sweet_tooth_drampa_base_drampa', 'recoil')",
+    "yawn": "q.bedrock_stateful('atlas_sweet_tooth_drampa_base_drampa', 'yawn_quirk', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": [
+        "STAND"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('head_ai', 1, -1, 70, -45, 45, -45)",
+        "q.bedrock('atlas_sweet_tooth_drampa_base_drampa', 'ground_idle')"
+      ],
+      "quirks": []
+    },
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": false,
+      "animations": [
+        "q.look('head_ai', 1, -1, 70, -45, 45, -45)",
+        "q.bedrock('atlas_sweet_tooth_drampa_base_drampa', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_sweet_tooth_drampa_base_drampa', 'yawn_quirk', 40, 80, 1)"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('head_ai', 1, -1, 70, -45, 45, -45)",
+        "q.bedrock('atlas_sweet_tooth_drampa_base_drampa', 'ground_walk')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('atlas_sweet_tooth_drampa_base_drampa', 'ride_ground_walk')"
+        }
+      ],
+      "quirks": []
+    },
+    "sleeping": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "animations": [
+        "q.bedrock('atlas_sweet_tooth_drampa_base_drampa', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "quirks": []
+    },
+    "hovering": {
+      "poseTypes": [
+        "HOVER"
+      ],
+      "animations": [
+        "q.look('head_ai', 1, -1, 70, -45, 45, -45)",
+        "q.bedrock('atlas_sweet_tooth_drampa_base_drampa', 'air_idle')"
+      ],
+      "quirks": []
+    },
+    "flying": {
+      "poseTypes": [
+        "FLY"
+      ],
+      "animations": [
+        "q.look('head_ai', 1, -1, 70, -45, 45, -45)",
+        "q.bedrock('atlas_sweet_tooth_drampa_base_drampa', 'air_fly')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('atlas_sweet_tooth_drampa_base_drampa', 'ride_air_fly')"
+        }
+      ],
+      "quirks": []
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "order": 1020,
+  "species": "cobblemon:absol",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "name": "aura",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "glow",
+          "enabled": false
+        }
+      ],
+      "model": "cobblemon:atlas_c182_absol.geo",
+      "poser": "cobblemon:atlas_c182_absol",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0359_absol/absol.png",
+      "condition": "!q.has_aspect('fallen-angel') && !q.has_aspect('greek-2026') && !q.has_aspect('greek-2026-aura1') && !q.has_aspect('greek-2026-aura2') && !q.has_aspect('masquerade') && !q.has_aspect('masquerade-aura') && !q.has_aspect('mega') && !q.has_aspect('mega-z') && !q.has_aspect('mega_z') && !q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0359_absol/absol_shiny.png",
+      "condition": "!q.has_aspect('fallen-angel') && !q.has_aspect('greek-2026') && !q.has_aspect('greek-2026-aura1') && !q.has_aspect('greek-2026-aura2') && !q.has_aspect('masquerade') && !q.has_aspect('masquerade-aura') && !q.has_aspect('mega') && !q.has_aspect('mega-z') && !q.has_aspect('mega_z') && !q.has_aspect('plushie')",
+      "layers": [
+        {
+          "name": "aura",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "glow",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0359_absol/absol_alpha.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "glow",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('fallen-angel') && !q.has_aspect('greek-2026') && !q.has_aspect('greek-2026-aura1') && !q.has_aspect('greek-2026-aura2') && !q.has_aspect('masquerade') && !q.has_aspect('masquerade-aura') && !q.has_aspect('mega') && !q.has_aspect('mega-z') && !q.has_aspect('mega_z') && !q.has_aspect('plushie')"
+    }
+  ]
+}

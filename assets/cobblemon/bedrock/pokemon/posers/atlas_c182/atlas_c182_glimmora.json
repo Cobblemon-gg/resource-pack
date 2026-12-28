@@ -1,0 +1,77 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_glimmora', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_glimmora', math.random(0,1) < 0.5 ? 'faint' : 'faint2', q.curve('one'))"
+  },
+  "portraitScale": 2,
+  "portraitTranslation": [
+    -0.54,
+    -0.1,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.bedrock('atlas_c182_glimmora', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND",
+        "HOVER",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_glimmora', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_glimmora', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseName": "sleep",
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.bedrock('atlas_c182_glimmora', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "HOVER",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_glimmora', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_c182_glimmora', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "FLY",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_glimmora', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.7,
+  "profileTranslation": [
+    0.02,
+    0.78,
+    0
+  ],
+  "rootBone": "glimmora"
+}

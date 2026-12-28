@@ -1,0 +1,144 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_pichu', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_pichu', 'faint', q.curve('one'))",
+    "physical": "q.bedrock_primary('atlas_c182_pichu', 'physical', q.curve('symmetrical_wide'))",
+    "recoil": "q.bedrock_stateful('atlas_c182_pichu', 'recoil')",
+    "special": "q.bedrock_primary('atlas_c182_pichu', 'special', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_primary('atlas_c182_pichu', 'status', q.curve('symmetrical_wide'))"
+  },
+  "portraitScale": 2.1,
+  "portraitTranslation": [
+    -0.1,
+    -0.8,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pichu', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pichu', 'blink')"
+      ]
+    },
+    "float": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pichu', 'surfacewater_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pichu', 'blink')"
+      ]
+    },
+    "shoulder_left": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pichu', 'shoulder_left')"
+      ],
+      "poseTypes": [
+        "SHOULDER_LEFT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pichu', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [
+            -7,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "shoulder_right": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pichu', 'shoulder_right')"
+      ],
+      "poseTypes": [
+        "SHOULDER_RIGHT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pichu', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [
+            7,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_pichu', 'sleep')"
+      ],
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pichu', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pichu', 'blink')",
+        "q.bedrock_quirk('atlas_c182_pichu', q.array('look_quirk','friend_quirk'), 30, 60, 1)"
+      ]
+    },
+    "swim": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pichu', 'surfacewater_swim')"
+      ],
+      "poseTypes": [
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pichu', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_pichu', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pichu', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.7,
+  "profileTranslation": [
+    0.0,
+    0.7,
+    0.0
+  ],
+  "rootBone": "pichu"
+}

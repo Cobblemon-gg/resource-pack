@@ -1,0 +1,47 @@
+{
+  "portraitScale": 0.78,
+  "portraitTranslation": [
+    -0.28,
+    0.86,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_houndstone', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_houndstone', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_houndstone', 'ground_idle')",
+        "q.quadruped_walk(0.66, 1, 'leg_front_left', 'leg_front_right', 'leg_back_left', 'leg_back_right')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_houndstone', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.52,
+  "profileTranslation": [
+    0.0,
+    0.95,
+    0
+  ],
+  "rootBone": "houndstone"
+}

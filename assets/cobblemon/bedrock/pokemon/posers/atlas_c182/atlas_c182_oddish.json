@@ -1,0 +1,118 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_oddish', 'cry')",
+    "recoil": "q.bedrock_stateful('atlas_c182_oddish', 'recoil')"
+  },
+  "portraitScale": 2,
+  "portraitTranslation": [
+    -0.05,
+    -1.27,
+    0
+  ],
+  "poses": {
+    "battle-sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_oddish', 'sleep')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 8, -18, 10, -10)",
+        "q.bedrock('atlas_c182_oddish', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_oddish', 'battle_cry')"
+      },
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_oddish', 'blink')"
+      ]
+    },
+    "running": {
+      "animations": [
+        "q.bedrock('atlas_c182_oddish', 'ground_run')"
+      ],
+      "condition": "q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_oddish', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_oddish', 'sleep')"
+      ],
+      "condition": "!q.is_standing_on_blocks(1, 'minecraft:dirt', 'minecraft:grass_block', 'minecraft:mycelium', 'minecraft:coarse_dirt', 'minecraft:podzol', 'minecraft:dirt_path', 'minecraft:farmland', 'minecraft:rooted_dirt')",
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 8, -18, 10, -10)",
+        "q.bedrock('atlas_c182_oddish', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_oddish', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_c182_oddish', 'ground_walk')"
+      ],
+      "condition": "!q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_oddish', 'blink')"
+      ]
+    },
+    "wild_sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_oddish', 'wild_sleep')"
+      ],
+      "condition": "q.is_standing_on_blocks(1, 'minecraft:dirt', 'minecraft:grass_block', 'minecraft:mycelium', 'minecraft:coarse_dirt', 'minecraft:podzol', 'minecraft:dirt_path', 'minecraft:farmland', 'minecraft:rooted_dirt')",
+      "isBattle": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    }
+  },
+  "profileScale": 0.85,
+  "profileTranslation": [
+    0,
+    0.5,
+    0
+  ],
+  "rootBone": "oddish"
+}

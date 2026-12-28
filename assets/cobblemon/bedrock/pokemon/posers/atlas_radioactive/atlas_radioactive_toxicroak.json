@@ -1,0 +1,111 @@
+{
+  "animations": {
+    "faint": "q.bedrock_primary('atlas_radioactive_toxicroak_toxicroak', 'faint')",
+    "physical": "q.bedrock_primary('atlas_radioactive_toxicroak_toxicroak', 'physical', q.curve('symmetrical_wide'))",
+    "recoil": "q.bedrock_stateful('atlas_radioactive_toxicroak_toxicroak', 'recoil')",
+    "special": "q.bedrock_primary('atlas_radioactive_toxicroak_toxicroak', 'special', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_primary('atlas_radioactive_toxicroak_toxicroak', 'status', q.curve('symmetrical_wide'))"
+  },
+  "portraitScale": 1.43,
+  "portraitTranslation": [
+    -0.45,
+    1.21,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head', 0.3, 0.3)",
+        "q.look('throat_sack', 0.3, 0.3)",
+        "q.look('neck', 0.2, 0.2)",
+        "q.look('torso3', 0.5, 0.5)",
+        "q.bedrock('atlas_radioactive_toxicroak_toxicroak', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('atlas_radioactive_toxicroak_toxicroak', 'battle_cry', q.curve('symmetrical_wide'))"
+      },
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_toxicroak_toxicroak', 'blink')"
+      ]
+    },
+    "running": {
+      "animations": [
+        "q.look('head', 0.3, 0.3)",
+        "q.look('throat_sack', 0.3, 0.3)",
+        "q.look('neck', 0.2, 0.2)",
+        "q.look('torso3', 0.5, 0.5)",
+        "q.bedrock('atlas_radioactive_toxicroak_toxicroak', 'ground_run')"
+      ],
+      "condition": "q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_toxicroak_toxicroak', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_radioactive_toxicroak_toxicroak', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head', 0.3, 0.3)",
+        "q.look('throat_sack', 0.3, 0.3)",
+        "q.look('neck', 0.2, 0.2)",
+        "q.look('torso3', 0.5, 0.5)",
+        "q.bedrock('atlas_radioactive_toxicroak_toxicroak', 'ground_idle')"
+      ],
+      "condition": "q.has_entity ? !q.in_air : 1.0",
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_toxicroak_toxicroak', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head', 0.3, 0.3)",
+        "q.look('throat_sack', 0.3, 0.3)",
+        "q.look('neck', 0.2, 0.2)",
+        "q.look('torso3', 0.5, 0.5)",
+        "q.bedrock('atlas_radioactive_toxicroak_toxicroak', 'ground_walk')"
+      ],
+      "condition": "!q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_toxicroak_toxicroak', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.59,
+  "profileTranslation": [
+    0,
+    0.84,
+    0
+  ],
+  "rootBone": "toxicroak"
+}

@@ -1,0 +1,60 @@
+{
+  "order": 1003,
+  "species": "cobblemon:braixen",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0654_braixen/braixen_emissive.png",
+          "translucent": true
+        }
+      ],
+      "model": "cobblemon:atlas_c182_braixen.geo",
+      "poser": "cobblemon:atlas_c182_braixen",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0654_braixen/braixen.png",
+      "condition": "!q.has_aspect('skel')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0654_braixen/braixen_emissive_shiny.png",
+          "translucent": true
+        }
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0654_braixen/braixen_shiny.png",
+      "condition": "!q.has_aspect('skel')"
+    },
+    {
+      "aspects": [
+        "cosmetic_item-silk_scarf"
+      ],
+      "layers": [
+        {
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0654_braixen/braixen_ribbon.png"
+        }
+      ],
+      "condition": "!q.has_aspect('skel')"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0654_braixen/braixen_alpha.png"
+        }
+      ],
+      "condition": "!q.has_aspect('skel')"
+    }
+  ]
+}

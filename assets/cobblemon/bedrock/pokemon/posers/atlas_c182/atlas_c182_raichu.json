@@ -1,0 +1,135 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_raichu', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_raichu', 'faint', q.curve('one'))",
+    "physical": "q.bedrock_primary('atlas_c182_raichu', 'physical', q.curve('symmetrical_wide'))",
+    "recoil": "q.bedrock_stateful('atlas_c182_raichu', 'recoil')",
+    "risingvoltage": "q.bedrock_primary('atlas_c182_raichu', 'special2', q.curve('symmetrical_wide'))",
+    "special": "q.bedrock_primary('atlas_c182_raichu', 'special', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_primary('atlas_c182_raichu', 'status', q.curve('symmetrical_wide'))",
+    "thunder": "q.bedrock_primary('atlas_c182_raichu', 'special2', q.curve('symmetrical_wide'))"
+  },
+  "portraitScale": 1.9,
+  "portraitTranslation": [
+    -0.2,
+    0.09,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 10, -30, 30, -30)",
+        "q.bedrock('atlas_c182_raichu', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('atlas_c182_raichu', 'battle_cry', q.curve('symmetrical_wide'))"
+      },
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_raichu', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_raichu', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 10, -30, 30, -30)",
+        "q.bedrock('atlas_c182_raichu', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_raichu', 'blink')",
+        "q.bedrock_quirk('atlas_c182_raichu', 'rub_quirk', 30, 60, 1)",
+        "q.bedrock_primary_quirk('atlas_c182_raichu', 'idle_quirk', 30, 60, 1, q.curve('symmetrical_wide'))"
+      ]
+    },
+    "surface-float": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 10, -30, 30, -30)",
+        "q.bedrock('atlas_c182_raichu', 'water_surface_idle')"
+      ],
+      "isBattle": false,
+      "isTouchingWater": true,
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_raichu', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [
+            0,
+            7,
+            0
+          ]
+        }
+      ]
+    },
+    "surface-swim": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 10, -30, 30, -30)",
+        "q.bedrock('atlas_c182_raichu', 'water_surface_swim')"
+      ],
+      "isTouchingWater": true,
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_raichu', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [
+            0,
+            7,
+            0
+          ]
+        }
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 10, -30, 30, -30)",
+        "q.bedrock('atlas_c182_raichu', 'ground_walk')"
+      ],
+      "isTouchingWater": false,
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_raichu', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.65,
+  "profileTranslation": [
+    0.0,
+    0.75,
+    0.0
+  ],
+  "rootBone": "raichu"
+}

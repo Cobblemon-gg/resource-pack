@@ -1,0 +1,48 @@
+{
+  "animations": {},
+  "portraitScale": 1.82,
+  "portraitTranslation": [
+    -1.03,
+    1.63,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 12.5, -30, 0, 0)",
+        "q.bedrock('atlas_c182_sawsbuck_winter', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_sawsbuck_winter', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 12.5, -30, 0, 0)",
+        "q.bedrock('atlas_c182_sawsbuck_winter', 'ground_idle')",
+        "q.quadruped_walk(1, 1, 'leg_front_left', 'leg_front_right', 'leg_back_left', 'leg_back_right')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_sawsbuck_winter', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.59,
+  "profileTranslation": [
+    -0.03,
+    0.82,
+    0
+  ],
+  "rootBone": "sawsbuck_winter"
+}

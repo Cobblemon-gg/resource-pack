@@ -1,0 +1,97 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_frogadier', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_frogadier', 'faint', q.curve('one'))"
+  },
+  "portraitScale": 1.9,
+  "portraitTranslation": [
+    -0.1,
+    1.4,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 5, -45, 45, -45)",
+        "q.bedrock('atlas_c182_frogadier', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_frogadier', 'blink')"
+      ]
+    },
+    "float": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_frogadier', 'water_idle')"
+      ],
+      "isTouchingWater": true,
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": []
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_frogadier', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 5, -45, 45, -45)",
+        "q.bedrock('atlas_c182_frogadier', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": []
+    },
+    "swimming": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_frogadier', 'water_swim')"
+      ],
+      "isTouchingWater": true,
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": []
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 0, -45, 45, -45)",
+        "q.bedrock('atlas_c182_frogadier', 'ground_walk')"
+      ],
+      "isTouchingWater": false,
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": []
+    }
+  },
+  "profileScale": 0.7,
+  "profileTranslation": [
+    0,
+    0.7,
+    0
+  ],
+  "rootBone": "frogadier"
+}

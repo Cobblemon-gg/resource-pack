@@ -1,0 +1,64 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_halloween_2026_froslass_base_froslass', 'cry')"
+  },
+  "portraitScale": 1.43,
+  "portraitTranslation": [
+    -0.06,
+    1.07,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_halloween_2026_froslass_base_froslass', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND",
+        "HOVER"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_froslass_base_froslass', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_halloween_2026_froslass_base_froslass', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "HOVER",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_froslass_base_froslass', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_halloween_2026_froslass_base_froslass', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "FLY"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_froslass_base_froslass', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.54,
+  "profileTranslation": [
+    0,
+    0.86,
+    0
+  ],
+  "rootBone": "froslass"
+}

@@ -1,0 +1,106 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_vileplume', 'cry')",
+    "recoil": "q.bedrock_stateful('atlas_c182_vileplume', 'recoil')"
+  },
+  "portraitScale": 1.64,
+  "portraitTranslation": [
+    -0.28,
+    -0.36,
+    0
+  ],
+  "poses": {
+    "battle-sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_vileplume', 'sleep')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 6, -18, 10, -10)",
+        "q.bedrock('atlas_c182_vileplume', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_vileplume', 'battle_cry')"
+      },
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_vileplume', 'blink')",
+        "q.bedrock_primary_quirk('atlas_c182_vileplume', 'quirk', 20, 40, 1, q.curve('symmetrical_wide'))"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_vileplume', 'sleep')"
+      ],
+      "condition": "!q.is_standing_on_blocks(1, 'minecraft:dirt', 'minecraft:grass_block', 'minecraft:mycelium', 'minecraft:coarse_dirt', 'minecraft:podzol', 'minecraft:dirt_path', 'minecraft:farmland', 'minecraft:rooted_dirt')",
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 6, -18, 10, -10)",
+        "q.bedrock('atlas_c182_vileplume', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_vileplume', 'blink')",
+        "q.bedrock_primary_quirk('atlas_c182_vileplume', 'quirk', 20, 40, 1, q.curve('symmetrical_wide'))"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_c182_vileplume', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_vileplume', 'blink')"
+      ]
+    },
+    "wild_sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_vileplume', 'wild_sleep')"
+      ],
+      "condition": "q.is_standing_on_blocks(1, 'minecraft:dirt', 'minecraft:grass_block', 'minecraft:mycelium', 'minecraft:coarse_dirt', 'minecraft:podzol', 'minecraft:dirt_path', 'minecraft:farmland', 'minecraft:rooted_dirt')",
+      "isBattle": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    }
+  },
+  "profileScale": 0.6,
+  "profileTranslation": [
+    0,
+    0.84,
+    0
+  ],
+  "rootBone": "vileplume"
+}

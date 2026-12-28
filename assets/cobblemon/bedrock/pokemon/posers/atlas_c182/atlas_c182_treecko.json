@@ -1,0 +1,165 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_treecko', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_treecko', 'faint', q.curve('one'))",
+    "physical": "q.bedrock_primary('atlas_c182_treecko', 'physical', q.curve('symmetrical_wide'))",
+    "recoil": "q.bedrock_stateful('atlas_c182_treecko', 'recoil')",
+    "special": "q.bedrock_primary('atlas_c182_treecko', 'special', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_primary('atlas_c182_treecko', 'status', q.curve('symmetrical_wide'))"
+  },
+  "portraitScale": 1.6,
+  "portraitTranslation": [
+    -0.17,
+    0.3,
+    0
+  ],
+  "poses": {
+    "battle-sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_treecko', 'battle_sleep')",
+        "q.bedrock('atlas_c182_treecko', 'head_scale')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 30, -30, 35, -35)",
+        "q.bedrock('atlas_c182_treecko', 'battle_idle')",
+        "q.bedrock('atlas_c182_treecko', 'head_scale')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('atlas_c182_treecko', 'battle_cry', q.curve('symmetrical_wide'))"
+      },
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_treecko', 'blink')"
+      ]
+    },
+    "run": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 30, -30, 35, -35)",
+        "q.bedrock('atlas_c182_treecko', 'ground_run')",
+        "q.bedrock('atlas_c182_treecko', 'head_scale')"
+      ],
+      "condition": "q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_treecko', 'blink')"
+      ]
+    },
+    "shoulder_left": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 30, -30, 35, -35)",
+        "q.bedrock('atlas_c182_treecko', 'shoulder_left')",
+        "q.bedrock('atlas_c182_treecko', 'head_scale')"
+      ],
+      "poseTypes": [
+        "SHOULDER_LEFT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_treecko', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [
+            2.25,
+            10.75,
+            6
+          ]
+        }
+      ]
+    },
+    "shoulder_right": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 30, -30, 35, -35)",
+        "q.bedrock('atlas_c182_treecko', 'shoulder_right')",
+        "q.bedrock('atlas_c182_treecko', 'head_scale')"
+      ],
+      "poseTypes": [
+        "SHOULDER_RIGHT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_treecko', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [
+            -2.25,
+            10.75,
+            6
+          ]
+        }
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_treecko', 'sleep')",
+        "q.bedrock('atlas_c182_treecko', 'head_scale')"
+      ],
+      "isBattle": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 30, -30, 35, -35)",
+        "q.bedrock('atlas_c182_treecko', 'ground_idle')",
+        "q.bedrock('atlas_c182_treecko', 'head_scale')"
+      ],
+      "condition": "q.has_entity ? !q.in_air : 1.0",
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_treecko', 'blink')",
+        "q.bedrock_quirk('atlas_c182_treecko', 'quirk_ground_idle', 20, 60, 1)"
+      ]
+    },
+    "walk": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 40, -20, 27.5, -27.5)",
+        "q.bedrock('atlas_c182_treecko', 'ground_walk')",
+        "q.bedrock('atlas_c182_treecko', 'head_scale')"
+      ],
+      "condition": "!q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_treecko', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.72,
+  "profileTranslation": [
+    0,
+    0.68,
+    0
+  ],
+  "rootBone": "treecko"
+}

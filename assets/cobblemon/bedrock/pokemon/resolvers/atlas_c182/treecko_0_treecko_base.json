@@ -1,0 +1,46 @@
+{
+  "order": 1000,
+  "species": "cobblemon:treecko",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [],
+      "model": "cobblemon:atlas_c182_treecko.geo",
+      "poser": "cobblemon:atlas_c182_treecko",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0252_treecko/treecko.png",
+      "condition": "!q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0252_treecko/treecko_shiny.png",
+      "layers": [],
+      "condition": "!q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "cosmetic_item-stick"
+      ],
+      "layers": [
+        {
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0252_treecko/treecko_stick.png"
+        }
+      ],
+      "condition": "!q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0252_treecko/treecko_alpha.png"
+        }
+      ],
+      "condition": "!q.has_aspect('plushie')"
+    }
+  ]
+}

@@ -20,13 +20,15 @@
       "poser": "cobblemon:atlas_msd18_wochien",
       "model": "cobblemon:atlas_msd18_wochien.geo",
       "texture": "cobblemon:textures/pokemon/atlas_msd18/1001_wochien/wochien.png",
-      "layers": []
+      "layers": [],
+      "condition": "!q.has_aspect('radioactive') && !q.has_aspect('radioactive-aura1') && !q.has_aspect('radioactive-aura2')"
     },
     {
       "aspects": [
         "shiny"
       ],
-      "texture": "cobblemon:textures/pokemon/atlas_msd18/1001_wochien/wochien_shiny.png"
+      "texture": "cobblemon:textures/pokemon/atlas_msd18/1001_wochien/wochien_shiny.png",
+      "condition": "!q.has_aspect('radioactive') && !q.has_aspect('radioactive-aura1') && !q.has_aspect('radioactive-aura2')"
     }
   ]
 }

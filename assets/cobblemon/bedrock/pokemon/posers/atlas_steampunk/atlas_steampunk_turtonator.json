@@ -1,0 +1,61 @@
+{
+  "portraitScale": 1.55,
+  "portraitTranslation": [
+    -1.23,
+    2.79,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_steampunk_turtonator_turtonator', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_steampunk_turtonator_turtonator', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_steampunk_turtonator_turtonator', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_steampunk_turtonator_turtonator', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_steampunk_turtonator_turtonator', 'ground_idle')",
+        "q.bimanual_swing(0.66, 1.4, 'arm_left', 'arm_right')",
+        "q.biped_walk(0.66, 1.4, 'leg_left', 'leg_right')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_steampunk_turtonator_turtonator', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.45,
+  "profileTranslation": [
+    0,
+    1.03,
+    0
+  ],
+  "rootBone": "turtonator"
+}

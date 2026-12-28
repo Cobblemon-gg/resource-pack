@@ -1,0 +1,50 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_barbaracle', 'cry')"
+  },
+  "portraitScale": 0.86,
+  "portraitTranslation": [
+    -0.1,
+    1.66,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_barbaracle', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_barbaracle', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.biped_walk(0.66, 0.8, 'leg_left', 'leg_right')",
+        "q.bedrock('atlas_c182_barbaracle', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_barbaracle', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.5,
+  "profileTranslation": [
+    0,
+    1,
+    0
+  ],
+  "rootBone": "barbaracle"
+}

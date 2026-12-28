@@ -1,0 +1,49 @@
+{
+  "animations": {},
+  "portraitScale": 2.31,
+  "portraitTranslation": [
+    -0.05,
+    0.16,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('body', 1, 1, 0, 0, 45, -45)",
+        "q.bedrock('atlas_c182_wormadam_plant', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "HOVER",
+        "PORTRAIT",
+        "PROFILE",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_wormadam_plant', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('body', 1, 1, 0, 0, 45, -45)",
+        "q.bedrock('atlas_c182_wormadam_plant', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM",
+        "FLY"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_wormadam_plant', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.85,
+  "profileTranslation": [
+    0,
+    0.75,
+    0
+  ],
+  "rootBone": "wormadam_plant"
+}

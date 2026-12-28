@@ -1,0 +1,44 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_spheal', 'cry')"
+  },
+  "portraitScale": 1.44,
+  "portraitTranslation": [
+    -0.15,
+    -0.26,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.bedrock('atlas_c182_spheal', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "SWIM",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_spheal', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_c182_spheal', 'ground_walk_placeholder')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ]
+    }
+  },
+  "profileScale": 0.73,
+  "profileTranslation": [
+    0,
+    0.59,
+    0
+  ],
+  "rootBone": "spheal"
+}

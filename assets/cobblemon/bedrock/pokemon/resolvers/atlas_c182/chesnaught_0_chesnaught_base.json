@@ -1,0 +1,49 @@
+{
+  "order": 1105,
+  "species": "cobblemon:chesnaught",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "model": "cobblemon:atlas_c182_chesnaught.geo",
+      "poser": "cobblemon:atlas_c182_chesnaught",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0652_chesnaught/chesnaught.png",
+      "condition": "!q.has_aspect('halloween-2026') && !q.has_aspect('halloween-2026-aura1') && !q.has_aspect('halloween-2026-aura2') && !q.has_aspect('mega') && !q.has_aspect('st-patricks') && !q.has_aspect('st-patricks-aura1') && !q.has_aspect('st-patricks-aura2')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0652_chesnaught/chesnaught_shiny.png",
+      "condition": "!q.has_aspect('halloween-2026') && !q.has_aspect('halloween-2026-aura1') && !q.has_aspect('halloween-2026-aura2') && !q.has_aspect('mega') && !q.has_aspect('st-patricks') && !q.has_aspect('st-patricks-aura1') && !q.has_aspect('st-patricks-aura2')",
+      "layers": [
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0652_chesnaught/chesnaught_alpha.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('halloween-2026') && !q.has_aspect('halloween-2026-aura1') && !q.has_aspect('halloween-2026-aura2') && !q.has_aspect('mega') && !q.has_aspect('st-patricks') && !q.has_aspect('st-patricks-aura1') && !q.has_aspect('st-patricks-aura2')"
+    }
+  ]
+}

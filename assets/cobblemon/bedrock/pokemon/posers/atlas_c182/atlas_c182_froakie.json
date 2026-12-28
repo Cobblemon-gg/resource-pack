@@ -1,0 +1,97 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_froakie', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_froakie', 'faint', q.curve('one'))"
+  },
+  "portraitScale": 1.86,
+  "portraitTranslation": [
+    -0.25,
+    -0.51,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_froakie', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_froakie', 'blink')"
+      ]
+    },
+    "float": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_froakie', 'water_idle')"
+      ],
+      "isTouchingWater": true,
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": []
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_froakie', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_froakie', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": []
+    },
+    "swimming": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_froakie', 'water_swim')"
+      ],
+      "isTouchingWater": true,
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": []
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_froakie', 'ground_walk')"
+      ],
+      "isTouchingWater": false,
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": []
+    }
+  },
+  "profileScale": 0.75,
+  "profileTranslation": [
+    0,
+    0.56,
+    0
+  ],
+  "rootBone": "froakie"
+}

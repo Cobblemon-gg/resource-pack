@@ -1,0 +1,60 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_quilladin', 'cry')"
+  },
+  "portraitScale": 1.57,
+  "portraitTranslation": [
+    -0.39,
+    0.48,
+    0
+  ],
+  "poses": {
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_quilladin', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_quilladin', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_quilladin', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_quilladin', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_quilladin', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.69,
+  "profileTranslation": [
+    0,
+    0.69,
+    0
+  ],
+  "rootBone": "quilladin"
+}

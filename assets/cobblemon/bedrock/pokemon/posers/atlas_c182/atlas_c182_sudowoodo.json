@@ -1,0 +1,114 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_sudowoodo', 'cry')",
+    "recoil": "q.bedrock_stateful('atlas_c182_sudowoodo', 'recoil')"
+  },
+  "portraitScale": 1.89,
+  "portraitTranslation": [
+    0.01,
+    1.31,
+    0
+  ],
+  "poses": {
+    "battle-sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_sudowoodo', 'battle_sleep')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "battle-standing": {
+      "animations": [
+        "q.look('torso', 0.5, 1, 2.5, -5, 2.5, -2.5)",
+        "q.look('torso2', 0.5, 1, 15, 5, 0, 0)",
+        "q.look('head_ai', 1, 1, 10, -10, 10, -10)",
+        "q.bedrock('atlas_c182_sudowoodo', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_sudowoodo', 'blink')",
+        "q.bedrock_quirk('atlas_c182_sudowoodo', 'battle_quirk')"
+      ]
+    },
+    "run": {
+      "animations": [
+        "q.look('torso', 0.75, 1, 5, -5, 12.5, -12.5)",
+        "q.look('torso2', 0.75, 1, 10, 0, 0, 0)",
+        "q.look('head_ai', 1, 1, 7.5, -5, 10, -10)",
+        "q.bedrock('atlas_c182_sudowoodo', 'ground_run')"
+      ],
+      "condition": "q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_sudowoodo', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_sudowoodo', 'sleep')"
+      ],
+      "isBattle": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('torso', 0.75, 1, 5, -5, 12.5, -12.5)",
+        "q.look('torso2', 0.75, 1, 10, 0, 0, 0)",
+        "q.look('head_ai', 1, 1, 7.5, -5, 10, -10)",
+        "q.bedrock('atlas_c182_sudowoodo', 'ground_idle')"
+      ],
+      "condition": "q.has_entity ? !q.in_air : 1.0",
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_sudowoodo', 'blink')"
+      ]
+    },
+    "walk": {
+      "animations": [
+        "q.look('torso', 0.75, 1, 5, -5, 12.5, -12.5)",
+        "q.look('torso2', 0.75, 1, 10, 0, 0, 0)",
+        "q.look('head_ai', 1, 1, 7.5, -5, 10, -10)",
+        "q.bedrock('atlas_c182_sudowoodo', 'ground_walk')"
+      ],
+      "condition": "!q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_sudowoodo', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.65,
+  "profileTranslation": [
+    0,
+    0.8,
+    0
+  ],
+  "rootBone": "sudowoodo"
+}

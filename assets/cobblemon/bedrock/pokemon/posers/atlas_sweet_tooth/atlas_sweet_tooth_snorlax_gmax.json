@@ -1,0 +1,60 @@
+{
+  "head": "head",
+  "portraitScale": 0.5,
+  "portraitTranslation": [
+    0,
+    0.84,
+    0
+  ],
+  "profileScale": 0.5,
+  "profileTranslation": [
+    0,
+    1,
+    0
+  ],
+  "poses": {
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND"
+      ],
+      "isBattle": true,
+      "isTouchingWater": false,
+      "animations": [
+        "q.bedrock('atlas_sweet_tooth_snorlax_gmax_snorlaxgmax', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_sweet_tooth_snorlax_gmax_snorlaxgmax', 'quirk_idle')"
+      ]
+    },
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_sweet_tooth_snorlax_gmax_snorlaxgmax', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.bedrock('atlas_sweet_tooth_snorlax_gmax_snorlaxgmax', 'ground_idle')"
+      ]
+    }
+  },
+  "rootBone": "snorlax",
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_sweet_tooth_snorlax_gmax_snorlaxgmax', 'cry')"
+  }
+}

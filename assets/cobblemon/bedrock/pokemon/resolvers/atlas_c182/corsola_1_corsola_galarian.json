@@ -1,0 +1,79 @@
+{
+  "order": 1103,
+  "species": "cobblemon:corsola",
+  "variations": [
+    {
+      "aspects": [
+        "galarian"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0222_corsola/corsola_galarian_emissive.png",
+          "translucent": true
+        },
+        {
+          "emissive": false,
+          "name": "ectoplasm",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0222_corsola/corsola_galarian_ectoplasm.png",
+          "translucent": true,
+          "translucent_cull": true
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "model": "cobblemon:atlas_c182_corsola_galarian.geo",
+      "poser": "cobblemon:atlas_c182_corsola_galarian",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0222_corsola/corsola_galarian.png",
+      "condition": "!q.has_aspect('summer-2026') && !q.has_aspect('summer-2026-aura1') && !q.has_aspect('summer-2026-aura2')"
+    },
+    {
+      "aspects": [
+        "galarian",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0222_corsola/corsola_galarian_emissive_shiny.png",
+          "translucent": true
+        },
+        {
+          "emissive": false,
+          "name": "ectoplasm",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0222_corsola/corsola_galarian_ectoplasm_shiny.png",
+          "translucent": true,
+          "translucent_cull": true
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0222_corsola/corsola_galarian_shiny.png",
+      "condition": "!q.has_aspect('summer-2026') && !q.has_aspect('summer-2026-aura1') && !q.has_aspect('summer-2026-aura2')"
+    },
+    {
+      "aspects": [
+        "galarian",
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0222_corsola/corsola_galarian_alpha.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('summer-2026') && !q.has_aspect('summer-2026-aura1') && !q.has_aspect('summer-2026-aura2')"
+    }
+  ]
+}

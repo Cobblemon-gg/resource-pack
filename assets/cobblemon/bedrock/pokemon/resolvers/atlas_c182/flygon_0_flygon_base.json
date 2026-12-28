@@ -1,0 +1,61 @@
+{
+  "order": 1023,
+  "species": "cobblemon:flygon",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "name": "eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0330_flygon/flygon_transparency.png",
+          "translucent": true,
+          "translucent_cull": true
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "model": "cobblemon:atlas_c182_flygon.geo",
+      "poser": "cobblemon:atlas_c182_flygon",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0330_flygon/flygon.png",
+      "condition": "!q.has_aspect('anniversary') && !q.has_aspect('anniversary-aura1') && !q.has_aspect('anniversary-aura2') && !q.has_aspect('shadow') && !q.has_aspect('shadow-aura1') && !q.has_aspect('shadow-aura2') && !q.has_aspect('world-cup') && !q.has_aspect('world-cup-aura1') && !q.has_aspect('world-cup-aura2')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "layers": [
+        {
+          "name": "eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0330_flygon/flygon_transparency_shiny.png",
+          "translucent": true,
+          "translucent_cull": true
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0330_flygon/flygon_shiny.png",
+      "condition": "!q.has_aspect('anniversary') && !q.has_aspect('anniversary-aura1') && !q.has_aspect('anniversary-aura2') && !q.has_aspect('shadow') && !q.has_aspect('shadow-aura1') && !q.has_aspect('shadow-aura2') && !q.has_aspect('world-cup') && !q.has_aspect('world-cup-aura1') && !q.has_aspect('world-cup-aura2')"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0330_flygon/flygon_alpha.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('anniversary') && !q.has_aspect('anniversary-aura1') && !q.has_aspect('anniversary-aura2') && !q.has_aspect('shadow') && !q.has_aspect('shadow-aura1') && !q.has_aspect('shadow-aura2') && !q.has_aspect('world-cup') && !q.has_aspect('world-cup-aura1') && !q.has_aspect('world-cup-aura2')"
+    }
+  ]
+}

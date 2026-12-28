@@ -1,0 +1,39 @@
+{
+  "order": 1000,
+  "species": "cobblemon:rockruff",
+  "variations": [
+    {
+      "aspects": [
+        "dusk-form"
+      ],
+      "layers": [],
+      "model": "cobblemon:atlas_c182_rockruff.geo",
+      "poser": "cobblemon:atlas_c182_rockruff",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0744_rockruff/rockruff.png",
+      "condition": "!q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "dusk-form",
+        "shiny"
+      ],
+      "layers": [],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0744_rockruff/rockruff_shiny.png",
+      "condition": "!q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "dusk-form",
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0744_rockruff/rockruff_alpha.png"
+        }
+      ],
+      "condition": "!q.has_aspect('plushie')"
+    }
+  ]
+}

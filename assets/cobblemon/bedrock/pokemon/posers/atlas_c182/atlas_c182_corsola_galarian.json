@@ -1,0 +1,78 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_corsola_galarian', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_corsola_galarian', 'faint', q.curve('one'))"
+  },
+  "portraitScale": 1.59,
+  "portraitTranslation": [
+    0.02,
+    -0.32,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai', 0.5)",
+        "q.bedrock('atlas_c182_corsola_galarian', 'battle_idle')",
+        "q.bedrock('atlas_c182_corsola_galarian', 'ectoplasma_overlay')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('atlas_c182_corsola_galarian', 'battle_cry')"
+      },
+      "poseTypes": [
+        "STAND",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_corsola_galarian', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_corsola_galarian', 'sleep')"
+      ],
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.bedrock('atlas_c182_corsola_galarian', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_corsola_galarian', 'quirk', 30, 60, 1)"
+      ],
+      "transitions": {
+        "battle-standing": "q.bedrock_primary('atlas_c182_corsola_galarian', 'battle_intro', q.curve('one'))"
+      }
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai', 0.5)",
+        "q.bedrock('atlas_c182_corsola_galarian', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_corsola_galarian', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.9,
+  "profileTranslation": [
+    0.01,
+    0.39,
+    0
+  ],
+  "rootBone": "corsola"
+}

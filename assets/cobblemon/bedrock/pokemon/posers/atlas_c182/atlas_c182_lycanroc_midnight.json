@@ -1,0 +1,50 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_lycanroc_midnight', 'cry')"
+  },
+  "portraitScale": 2.23,
+  "portraitTranslation": [
+    -0.8,
+    0.76,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_lycanroc_midnight', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_lycanroc_midnight', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_lycanroc_midnight', 'ground_idle')",
+        "q.biped_walk(1, 1, 'leg_left', 'leg_right')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_lycanroc_midnight', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.65,
+  "profileTranslation": [
+    -0.04,
+    0.79,
+    0
+  ],
+  "rootBone": "lycanroc_midnight"
+}

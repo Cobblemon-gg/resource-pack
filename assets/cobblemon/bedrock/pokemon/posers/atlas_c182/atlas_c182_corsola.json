@@ -1,0 +1,129 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_corsola', 'cry')",
+    "physical": "q.bedrock_primary('atlas_c182_corsola', 'physical', q.curve('symmetrical'))"
+  },
+  "portraitScale": 1.59,
+  "portraitTranslation": [
+    0.02,
+    -0.7,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head', 0.5)",
+        "q.bedrock('atlas_c182_corsola', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_corsola', 'blink')"
+      ]
+    },
+    "float": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.look('head')",
+        "q.bedrock('atlas_c182_corsola', 'water_idle')"
+      ],
+      "isTouchingWater": true,
+      "isUnderWater": true,
+      "poseTypes": [
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_corsola', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_corsola', 'sleep')"
+      ],
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head', 0.5)",
+        "q.bedrock('atlas_c182_corsola', 'ground_idle')"
+      ],
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND",
+        "PORTRAIT",
+        "PROFILE",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_corsola', 'blink')"
+      ]
+    },
+    "surface_idle": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.look('head')",
+        "q.bedrock('atlas_c182_corsola', 'surfacewater_idle')"
+      ],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "poseTypes": [
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_corsola', 'blink')"
+      ]
+    },
+    "surface_swim": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.bedrock('atlas_c182_corsola', 'surfacewater_swim')"
+      ],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "poseTypes": [
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_corsola', 'blink')"
+      ]
+    },
+    "swim": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.bedrock('atlas_c182_corsola', 'water_swim')"
+      ],
+      "isTouchingWater": true,
+      "isUnderWater": true,
+      "poseTypes": [
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_corsola', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_c182_corsola', 'ground_walk')"
+      ],
+      "isTouchingWater": false,
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_corsola', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.9,
+  "profileTranslation": [
+    0.01,
+    0.45,
+    0
+  ],
+  "rootBone": "corsola"
+}

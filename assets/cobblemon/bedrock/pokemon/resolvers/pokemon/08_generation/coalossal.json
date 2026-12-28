@@ -46,13 +46,15 @@
           "name": "glow",
           "enabled": false
         }
-      ]
+      ],
+      "condition": "!q.has_aspect('steampunk') && !q.has_aspect('steampunk-aura1') && !q.has_aspect('steampunk-aura2')"
     },
     {
       "aspects": [
         "shiny"
       ],
-      "texture": "cobblemon:textures/pokemon/atlas_msd18/0839_coalossal/coalossal_shiny.png"
+      "texture": "cobblemon:textures/pokemon/atlas_msd18/0839_coalossal/coalossal_shiny.png",
+      "condition": "!q.has_aspect('steampunk') && !q.has_aspect('steampunk-aura1') && !q.has_aspect('steampunk-aura2')"
     },
     {
       "aspects": [
@@ -64,7 +66,8 @@
           "texture": "cobblemon:textures/pokemon/atlas_msd18/0839_coalossal/coalossal_alpha.png",
           "emissive": true
         }
-      ]
+      ],
+      "condition": "!q.has_aspect('steampunk') && !q.has_aspect('steampunk-aura1') && !q.has_aspect('steampunk-aura2')"
     }
   ]
 }

@@ -1,0 +1,79 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_poliwag', 'cry')"
+  },
+  "portraitScale": 1.8,
+  "portraitTranslation": [
+    -0.09,
+    -0.7,
+    0
+  ],
+  "poses": {
+    "float": {
+      "animations": [
+        "q.bedrock('atlas_c182_poliwag', 'water_idle_placeholder')"
+      ],
+      "poseTypes": [
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_poliwag', 'blink_placeholder')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_poliwag', 'sleep_placeholder')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseName": "sleep",
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.bedrock('atlas_c182_poliwag', 'ground_idle_placeholder')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_poliwag', 'blink_placeholder')"
+      ]
+    },
+    "swim": {
+      "animations": [
+        "q.bedrock('atlas_c182_poliwag', 'water_swim_placeholder')"
+      ],
+      "poseTypes": [
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_poliwag', 'blink_placeholder')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_c182_poliwag', 'ground_walk_placeholder')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_poliwag', 'blink_placeholder')"
+      ]
+    }
+  },
+  "profileScale": 0.9,
+  "profileTranslation": [
+    0,
+    0.4,
+    0
+  ],
+  "rootBone": "poliwag"
+}

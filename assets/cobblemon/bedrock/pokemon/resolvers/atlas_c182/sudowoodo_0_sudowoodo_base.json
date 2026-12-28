@@ -1,0 +1,47 @@
+{
+  "order": 1000,
+  "species": "cobblemon:sudowoodo",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [],
+      "model": "cobblemon:atlas_c182_sudowoodo_male.geo",
+      "poser": "cobblemon:atlas_c182_sudowoodo",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0185_sudowoodo/sudowoodo.png",
+      "condition": "!q.has_aspect('christmas-2026') && !q.has_aspect('christmas-2026-aura') && !q.has_aspect('christmas-2026-aura2') && !q.has_aspect('thanksgiving-2026') && !q.has_aspect('thanksgiving-2026-aura1') && !q.has_aspect('thanksgiving-2026-aura2')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0185_sudowoodo/sudowoodo_shiny.png",
+      "layers": [],
+      "condition": "!q.has_aspect('christmas-2026') && !q.has_aspect('christmas-2026-aura') && !q.has_aspect('christmas-2026-aura2') && !q.has_aspect('thanksgiving-2026') && !q.has_aspect('thanksgiving-2026-aura1') && !q.has_aspect('thanksgiving-2026-aura2')"
+    },
+    {
+      "aspects": [
+        "cosmetic_item-gold_armor"
+      ],
+      "layers": [
+        {
+          "name": "golden",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0185_sudowoodo/sudowoodo_golden.png"
+        }
+      ],
+      "condition": "!q.has_aspect('christmas-2026') && !q.has_aspect('christmas-2026-aura') && !q.has_aspect('christmas-2026-aura2') && !q.has_aspect('thanksgiving-2026') && !q.has_aspect('thanksgiving-2026-aura1') && !q.has_aspect('thanksgiving-2026-aura2')"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0185_sudowoodo/sudowoodo_alpha.png"
+        }
+      ],
+      "condition": "!q.has_aspect('christmas-2026') && !q.has_aspect('christmas-2026-aura') && !q.has_aspect('christmas-2026-aura2') && !q.has_aspect('thanksgiving-2026') && !q.has_aspect('thanksgiving-2026-aura1') && !q.has_aspect('thanksgiving-2026-aura2')"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_radioactive_scolipede_scolipede', 'cry')",
+    "recoil": "q.bedrock_stateful('atlas_radioactive_scolipede_scolipede', 'recoil')"
+  },
+  "firstPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.45,
+      0
+    ]
+  },
+  "portraitScale": 1.21,
+  "portraitTranslation": [
+    -0.97,
+    2.42,
+    0
+  ],
+  "poses": {
+    "battle-sleep": {
+      "animations": [
+        "q.bedrock('atlas_radioactive_scolipede_scolipede', 'sleep')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "battle-standing": {
+      "animations": [
+        "q.look('head', 1, 1, 30, -5, 25, -25)",
+        "q.bedrock('atlas_radioactive_scolipede_scolipede', 'battle_idle')"
+      ],
+      "condition": "!q.in_air",
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_radioactive_scolipede_scolipede', 'cry_idle')"
+      },
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_scolipede_scolipede', 'blink')"
+      ]
+    },
+    "in-air": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_radioactive_scolipede_scolipede', 'ride_jump')"
+      ],
+      "condition": "q.in_air && q.is_ridden",
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "WALK"
+      ],
+      "transformTicks": 5,
+      "transformToTicks": 5
+    },
+    "run": {
+      "animations": [
+        "q.look('head', 1, 1, 30, -5, 25, -25)",
+        "q.bedrock('atlas_radioactive_scolipede_scolipede', 'ground_run')",
+        {
+          "animation": "q.bedrock('atlas_radioactive_scolipede_scolipede', 'ride_ground_run')",
+          "condition": "q.is_ridden && q.has_entity"
+        }
+      ],
+      "condition": "!q.in_air && q.is_sprinting",
+      "isBattle": false,
+      "poseName": "run",
+      "poseTypes": [
+        "STAND",
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_scolipede_scolipede', 'blink')"
+      ],
+      "transformTicks": 10
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_radioactive_scolipede_scolipede', 'sleep_wild')"
+      ],
+      "isBattle": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head', 1, 1, 30, -5, 25, -25)",
+        "q.bedrock('atlas_radioactive_scolipede_scolipede', 'ground_idle')"
+      ],
+      "condition": "!q.in_air",
+      "isBattle": false,
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_scolipede_scolipede', 'blink')",
+        "q.bedrock_quirk('atlas_radioactive_scolipede_scolipede', q.array('idle_quirk', 'idle_quirk2'))"
+      ],
+      "transformTicks": 10
+    },
+    "walk": {
+      "animations": [
+        "q.look('head', 1, 1, 30, -5, 25, -25)",
+        "q.bedrock('atlas_radioactive_scolipede_scolipede', 'ground_walk')",
+        {
+          "animation": "q.bedrock('atlas_radioactive_scolipede_scolipede', 'ride_ground_walk')",
+          "condition": "q.is_ridden && q.has_entity"
+        }
+      ],
+      "condition": "!q.in_air && !q.is_sprinting",
+      "isBattle": false,
+      "poseName": "walk",
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_radioactive_scolipede_scolipede', 'blink')"
+      ],
+      "transformTicks": 10
+    }
+  },
+  "profileScale": 0.39,
+  "profileTranslation": [
+    -0.06,
+    1.16,
+    0
+  ],
+  "rootBone": "scolipede",
+  "thirdPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.5,
+      0.5
+    ],
+    "seat_1_reverse": [
+      0,
+      0.5,
+      0.5
+    ]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [
+      0,
+      0.5,
+      0.5
+    ],
+    "seat_1_reverse": [
+      0,
+      0.5,
+      0.5
+    ]
+  }
+}

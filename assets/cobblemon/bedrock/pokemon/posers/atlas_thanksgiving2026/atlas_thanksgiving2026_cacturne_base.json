@@ -1,0 +1,88 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_thanksgiving2026_cacturne', 'cry')",
+    "recoil": "q.bedrock_stateful('atlas_thanksgiving2026_cacturne', 'recoil')"
+  },
+  "portraitScale": 2.4,
+  "portraitTranslation": [
+    -0.1,
+    0.88,
+    0
+  ],
+  "poses": {
+    "battle_idle": {
+      "animations": [
+        "q.bedrock('atlas_thanksgiving2026_cacturne', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseName": "battle_idle",
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_thanksgiving2026_cacturne', 'blink')"
+      ]
+    },
+    "running": {
+      "animations": [
+        "q.bedrock('atlas_thanksgiving2026_cacturne', 'ground_run')"
+      ],
+      "condition": "q.is_sprinting",
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_thanksgiving2026_cacturne', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_thanksgiving2026_cacturne', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_thanksgiving2026_cacturne', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_thanksgiving2026_cacturne', 'blink')"
+      ]
+    },
+    "walk": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_thanksgiving2026_cacturne', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_thanksgiving2026_cacturne', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.7,
+  "profileTranslation": [
+    0,
+    0.68,
+    0
+  ],
+  "rootBone": "atlas_thanksgiving2026_cacturne"
+}

@@ -1,0 +1,44 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_halloween_2026_lycanroc_dusk_form_lycanroc_dusk', 'cry')"
+  },
+  "portraitScale": 2.23,
+  "portraitTranslation": [
+    -1.13,
+    0.19,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 25, -25, 40, -40)",
+        "q.bedrock('atlas_halloween_2026_lycanroc_dusk_form_lycanroc_dusk', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai', 1, 1, 25, -25, 40, -40)",
+        "q.bedrock('atlas_halloween_2026_lycanroc_dusk_form_lycanroc_dusk', 'ground_idle')",
+        "q.quadruped_walk(1, 1, 'leg_front_left', 'leg_front_right', 'leg_back_left', 'leg_back_right')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ]
+    }
+  },
+  "profileScale": 0.65,
+  "profileTranslation": [
+    -0.02,
+    0.79,
+    0
+  ],
+  "rootBone": "lycanroc_dusk"
+}

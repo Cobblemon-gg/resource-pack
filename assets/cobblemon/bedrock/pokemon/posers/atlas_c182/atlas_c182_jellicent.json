@@ -1,0 +1,70 @@
+{
+  "animations": {
+    "recoil": "q.bedrock_stateful('atlas_c182_jellicent', 'recoil')"
+  },
+  "portraitScale": 1.13,
+  "portraitTranslation": [
+    -0.56,
+    1.64,
+    0
+  ],
+  "poses": {
+    "flying": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.look('head')",
+        "q.bedrock('atlas_c182_jellicent', 'water_swim')"
+      ],
+      "poseTypes": [
+        "FLY",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_jellicent', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_jellicent', 'sleep')"
+      ],
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_jellicent', 'water_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_jellicent', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_jellicent', 'water_swim')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_jellicent', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.51,
+  "profileTranslation": [
+    0,
+    1.05,
+    0
+  ],
+  "rootBone": "jellicent"
+}

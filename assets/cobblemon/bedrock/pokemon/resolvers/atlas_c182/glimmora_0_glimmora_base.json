@@ -1,0 +1,59 @@
+{
+  "order": 1020,
+  "species": "cobblemon:glimmora",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0970_glimmora/glimmora_emissive.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "model": "cobblemon:atlas_c182_glimmora.geo",
+      "poser": "cobblemon:atlas_c182_glimmora",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0970_glimmora/glimmora.png",
+      "condition": "!q.has_aspect('karma') && !q.has_aspect('karma-aura1') && !q.has_aspect('karma-aura2') && !q.has_aspect('mega') && !q.has_aspect('st-patricks') && !q.has_aspect('st-patricks-aura1') && !q.has_aspect('st-patricks-aura2')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0970_glimmora/glimmora_emissive_shiny.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0970_glimmora/glimmora_shiny.png",
+      "condition": "!q.has_aspect('karma') && !q.has_aspect('karma-aura1') && !q.has_aspect('karma-aura2') && !q.has_aspect('mega') && !q.has_aspect('st-patricks') && !q.has_aspect('st-patricks-aura1') && !q.has_aspect('st-patricks-aura2')"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0970_glimmora/glimmora_alpha.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('karma') && !q.has_aspect('karma-aura1') && !q.has_aspect('karma-aura2') && !q.has_aspect('mega') && !q.has_aspect('st-patricks') && !q.has_aspect('st-patricks-aura1') && !q.has_aspect('st-patricks-aura2')"
+    }
+  ]
+}

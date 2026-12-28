@@ -1,0 +1,50 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_grubbin', 'cry')",
+    "physical": "q.bedrock_primary('atlas_c182_grubbin', 'physical', q.curve('symmetrical_wide'))"
+  },
+  "portraitScale": 2.08,
+  "portraitTranslation": [
+    -0.12,
+    -1.5,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_grubbin', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_grubbin', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_grubbin', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_grubbin', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.79,
+  "profileTranslation": [
+    0.06,
+    0.59,
+    0
+  ],
+  "rootBone": "grubbin"
+}

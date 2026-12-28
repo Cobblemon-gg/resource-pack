@@ -1,0 +1,102 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_greninja_ash', 'cry')"
+  },
+  "portraitScale": 1.7,
+  "portraitTranslation": [
+    -0.2,
+    2.92,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.look('tongue1', -1, 1, 70, -45, 0, 0)",
+        "q.bedrock('atlas_c182_greninja_ash', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_greninja_ash', 'blink')"
+      ]
+    },
+    "float": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.look('head_ai')",
+        "q.look('tongue1', -1, 1, 70, -45, 0, 0)",
+        "q.bedrock('atlas_c182_greninja_ash', 'water_idle')"
+      ],
+      "isTouchingWater": true,
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "quirks": []
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_greninja_ash', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.look('tongue1', -1, 1, 70, -45, 0, 0)",
+        "q.bedrock('atlas_c182_greninja_ash', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": []
+    },
+    "swimming": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.look('head_ai')",
+        "q.look('tongue1', -1, 1, 70, -45, 0, 0)",
+        "q.bedrock('atlas_c182_greninja_ash', 'water_swim')"
+      ],
+      "isTouchingWater": true,
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": []
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.look('tongue1', -1, 1, 70, -45, 0, 0)",
+        "q.bedrock('atlas_c182_greninja_ash', 'ground_walk')"
+      ],
+      "isTouchingWater": false,
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": []
+    }
+  },
+  "profileScale": 0.45,
+  "profileTranslation": [
+    0,
+    1.02,
+    0
+  ],
+  "rootBone": "greninja_ash"
+}

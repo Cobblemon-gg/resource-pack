@@ -1,0 +1,153 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_anniversary2_dragonair_base_dragonair', 'cry')"
+  },
+  "portraitScale": 2.1,
+  "portraitTranslation": [
+    -0.02,
+    2.26,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "isTouchingWater": false,
+      "poseTypes": [
+        "STAND"
+      ],
+      "transformTicks": 10
+    },
+    "float": {
+      "animations": [
+        "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'water_idle')"
+      ],
+      "isTouchingWater": true,
+      "namedAnimations": {
+        "sleep": "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'water_sleep')"
+      },
+      "poseTypes": [
+        "FLOAT"
+      ],
+      "transformTicks": 10
+    },
+    "fly": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'water_swim')"
+      ],
+      "poseTypes": [
+        "FLY"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_anniversary2_dragonair_base_dragonair', 'blink')"
+      ],
+      "transformTicks": 10
+    },
+    "hover": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'water_idle')"
+      ],
+      "poseTypes": [
+        "HOVER"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_anniversary2_dragonair_base_dragonair', 'blink')"
+      ],
+      "transformTicks": 10
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_anniversary2_dragonair_base_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_anniversary2_dragonair_base_dragonair', 'blink')"
+      ],
+      "transformTicks": 10
+    },
+    "surface_float": {
+      "animations": [
+        "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'surfacewater_idle')"
+      ],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "namedAnimations": {
+        "sleep": "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'water_sleep')"
+      },
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "transformTicks": 10
+    },
+    "surface_swim": {
+      "animations": [
+        "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'surfacewater_swim')"
+      ],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "namedAnimations": {
+        "sleep": "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'water_sleep')"
+      },
+      "poseTypes": [
+        "SWIM",
+        "FLY"
+      ],
+      "transformTicks": 10
+    },
+    "swim": {
+      "animations": [
+        "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'water_swim')"
+      ],
+      "isTouchingWater": true,
+      "namedAnimations": {
+        "sleep": "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'water_sleep')"
+      },
+      "poseTypes": [
+        "SWIM"
+      ],
+      "transformTicks": 10
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_anniversary2_dragonair_base_dragonair', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_anniversary2_dragonair_base_dragonair', 'blink')"
+      ],
+      "transformTicks": 10
+    }
+  },
+  "profileScale": 0.57,
+  "profileTranslation": [
+    0,
+    1,
+    0
+  ],
+  "rootBone": "dragonair"
+}

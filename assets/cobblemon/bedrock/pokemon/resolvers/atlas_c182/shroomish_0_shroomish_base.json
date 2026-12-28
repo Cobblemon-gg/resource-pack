@@ -1,0 +1,49 @@
+{
+  "order": 1003,
+  "species": "cobblemon:shroomish",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "model": "cobblemon:atlas_c182_shroomish.geo",
+      "poser": "cobblemon:atlas_c182_shroomish",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0285_shroomish/shroomish.png",
+      "condition": "!q.has_aspect('anniversary') && !q.has_aspect('anniversary-aura1') && !q.has_aspect('anniversary-aura2')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0285_shroomish/shroomish_shiny.png",
+      "condition": "!q.has_aspect('anniversary') && !q.has_aspect('anniversary-aura1') && !q.has_aspect('anniversary-aura2')",
+      "layers": [
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0285_shroomish/shroomish_alpha.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('anniversary') && !q.has_aspect('anniversary-aura1') && !q.has_aspect('anniversary-aura2')"
+    }
+  ]
+}

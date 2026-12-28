@@ -1,0 +1,33 @@
+{
+  "order": 1003,
+  "species": "cobblemon:gloom",
+  "variations": [
+    {
+      "aspects": [
+        "valencian"
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0044_gloom/gloom_valencian.png",
+      "condition": "!q.has_aspect('plushie')",
+      "layers": [
+        {
+          "name": "emissive",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "valencian",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0044_gloom/gloom_valencian_shiny.png",
+      "condition": "!q.has_aspect('plushie')",
+      "layers": [
+        {
+          "name": "emissive",
+          "enabled": false
+        }
+      ]
+    }
+  ]
+}

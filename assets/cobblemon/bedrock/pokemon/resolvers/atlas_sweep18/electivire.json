@@ -12,13 +12,15 @@
           "name": "alpha_eyes",
           "enabled": false
         }
-      ]
+      ],
+      "condition": "!q.has_aspect('neon-cyber') && !q.has_aspect('neon-cyber-aura') && !q.has_aspect('radioactive') && !q.has_aspect('radioactive-aura1') && !q.has_aspect('radioactive-aura2')"
     },
     {
       "aspects": [
         "shiny"
       ],
-      "texture": "cobblemon:textures/pokemon/atlas_sweep18/0466_electivire/electivire_shiny.png"
+      "texture": "cobblemon:textures/pokemon/atlas_sweep18/0466_electivire/electivire_shiny.png",
+      "condition": "!q.has_aspect('neon-cyber') && !q.has_aspect('neon-cyber-aura') && !q.has_aspect('radioactive') && !q.has_aspect('radioactive-aura1') && !q.has_aspect('radioactive-aura2')"
     },
     {
       "aspects": [
@@ -30,7 +32,8 @@
           "texture": "cobblemon:textures/pokemon/atlas_sweep18/0466_electivire/electivire_alpha.png",
           "emissive": true
         }
-      ]
+      ],
+      "condition": "!q.has_aspect('neon-cyber') && !q.has_aspect('neon-cyber-aura') && !q.has_aspect('radioactive') && !q.has_aspect('radioactive-aura1') && !q.has_aspect('radioactive-aura2')"
     }
   ]
 }

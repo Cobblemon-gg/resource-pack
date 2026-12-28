@@ -1,0 +1,64 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_hydrapple', 'cry')"
+  },
+  "portraitScale": 1.74,
+  "portraitTranslation": [
+    -0.34,
+    2.37,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('main_head_neck_end_bend', 1, 1, 5, -5, 15, -15)",
+        "q.look('main_head_neck_tip', 1, 1, 5, -5, 15, -15)",
+        "q.look('head_ai', 1, -1, 15, -15, 15, -15)",
+        "q.bedrock('atlas_c182_hydrapple', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_hydrapple', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('main_head_neck_end_bend', 1, 1, 5, -5, 15, -15)",
+        "q.look('main_head_neck_tip', 1, 1, 5, -5, 15, -15)",
+        "q.look('head_ai', 1, -1, 15, -15, 15, -15)",
+        "q.bedrock('atlas_c182_hydrapple', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_hydrapple', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_c182_hydrapple', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_hydrapple', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.54,
+  "profileTranslation": [
+    0.0,
+    0.93,
+    0
+  ],
+  "rootBone": "hydrapple"
+}

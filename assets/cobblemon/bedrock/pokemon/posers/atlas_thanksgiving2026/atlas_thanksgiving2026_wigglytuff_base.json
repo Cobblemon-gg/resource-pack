@@ -1,0 +1,45 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_thanksgiving2026_wigglytuff', 'cry')",
+    "faint": "q.bedrock_primary('atlas_thanksgiving2026_wigglytuff', 'faint', q.curve('one'))"
+  },
+  "portraitScale": 1.38,
+  "portraitTranslation": [
+    -0.21,
+    0.48,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.bedrock('atlas_thanksgiving2026_wigglytuff', 'ground_idle')"
+      ],
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.biped_walk(0.66, 0.6, 'foot_left', 'foot_right')",
+        "q.bedrock('atlas_thanksgiving2026_wigglytuff', 'ground_idle')"
+      ],
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ]
+    }
+  },
+  "profileScale": 0.61,
+  "profileTranslation": [
+    0.0,
+    0.79,
+    0.0
+  ],
+  "rootBone": "atlas_thanksgiving2026_wigglytuff"
+}

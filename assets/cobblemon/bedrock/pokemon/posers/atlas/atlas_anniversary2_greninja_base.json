@@ -1,0 +1,173 @@
+{
+  "rootBone": "greninja",
+  "portraitScale": 2.2,
+  "portraitTranslation": [
+    -0.1,
+    1.34,
+    0
+  ],
+  "profileScale": 0.7,
+  "profileTranslation": [
+    0,
+    0.7,
+    0
+  ],
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'cry')",
+    "faint": "q.bedrock_primary('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'faint', q.curve('one'))"
+  },
+  "poses": {
+    "sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "transformTicks": 10,
+      "transformedParts": [
+        {
+          "part": "hand_shuriken_left",
+          "isVisible": false
+        },
+        {
+          "part": "hand_shuriken_right",
+          "isVisible": false
+        }
+      ],
+      "animations": [
+        "q.bedrock('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_anniversary2_greninja_base_dummy', 'cry')"
+      }
+    },
+    "standing": {
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": false,
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "hand_shuriken_left",
+          "isVisible": false
+        },
+        {
+          "part": "hand_shuriken_right",
+          "isVisible": false
+        }
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'ground_idle')"
+      ]
+    },
+    "walk": {
+      "poseName": "walk",
+      "poseTypes": [
+        "WALK"
+      ],
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "hand_shuriken_left",
+          "isVisible": false
+        },
+        {
+          "part": "hand_shuriken_right",
+          "isVisible": false
+        }
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'ground_walk')"
+      ]
+    },
+    "swim_idle": {
+      "poseName": "swim_idle",
+      "poseTypes": [
+        "FLOAT",
+        "HOVER"
+      ],
+      "isBattle": false,
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "hand_shuriken_left",
+          "isVisible": false
+        },
+        {
+          "part": "hand_shuriken_right",
+          "isVisible": false
+        }
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'water_idle')"
+      ]
+    },
+    "swim": {
+      "poseName": "swim",
+      "poseTypes": [
+        "SWIM",
+        "FLY"
+      ],
+      "isBattle": false,
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "hand_shuriken_left",
+          "isVisible": false
+        },
+        {
+          "part": "hand_shuriken_right",
+          "isVisible": false
+        }
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'water_swim')"
+      ]
+    },
+    "battle_idle": {
+      "poseName": "battle_idle",
+      "poseTypes": [
+        "STAND",
+        "NONE"
+      ],
+      "isBattle": true,
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "hand_shuriken_left",
+          "isVisible": false
+        },
+        {
+          "part": "hand_shuriken_right",
+          "isVisible": false
+        }
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_anniversary2_greninja_base_atlas_c182_legacy_greninja', 'battle_idle')"
+      ]
+    }
+  }
+}

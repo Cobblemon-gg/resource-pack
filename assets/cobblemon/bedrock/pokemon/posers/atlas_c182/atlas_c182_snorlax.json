@@ -1,0 +1,94 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_snorlax', 'cry')",
+    "recoil": "q.bedrock_stateful('atlas_c182_snorlax', 'recoil', q.curve('symmetrical_wide'))"
+  },
+  "portraitScale": 1.06,
+  "portraitTranslation": [
+    -0.25,
+    2.36,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_snorlax', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "coolhat"
+        }
+      ],
+      "transitions": {
+        "sleep": "q.bedrock_primary('atlas_c182_snorlax', 'sleep_intro')"
+      }
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_snorlax', 'sleep')"
+      ],
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_snorlax', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_snorlax', 'quirk_idle')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "coolhat"
+        }
+      ],
+      "transitions": {
+        "sleep": "q.bedrock_primary('atlas_c182_snorlax', 'sleep_intro')"
+      }
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_snorlax', 'ground_walk')"
+      ],
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK",
+        "SWIM",
+        "FLY"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "coolhat"
+        }
+      ],
+      "transitions": {
+        "sleep": "q.bedrock_primary('atlas_c182_snorlax', 'sleep_intro')"
+      }
+    }
+  },
+  "profileScale": 0.41,
+  "profileTranslation": [
+    -0.01,
+    1.16,
+    0
+  ],
+  "rootBone": "snorlax"
+}

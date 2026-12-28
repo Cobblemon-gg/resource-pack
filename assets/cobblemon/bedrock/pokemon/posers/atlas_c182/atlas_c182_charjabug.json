@@ -1,0 +1,60 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_charjabug', 'cry')"
+  },
+  "portraitScale": 1.9,
+  "portraitTranslation": [
+    -0.11,
+    -1.21,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head', 0.25, 0.25)",
+        "q.look('torso2', 0.25, 0.25)",
+        "q.bedrock('atlas_c182_charjabug', 'ground_idle')",
+        {
+          "animation": "q.bedrock('atlas_c182_charjabug', 'hold_tool')",
+          "condition": "q.is_holding_item"
+        }
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_charjabug', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_c182_charjabug', 'ground_idle')",
+        {
+          "animation": "q.bedrock('atlas_c182_charjabug', 'hold_tool')",
+          "condition": "q.is_holding_item"
+        }
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_charjabug', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.76,
+  "profileTranslation": [
+    0.01,
+    0.63,
+    0
+  ],
+  "properties": {
+    "item_display_context": "THIRD_PERSON_RIGHT_HAND"
+  },
+  "rootBone": "charjabug"
+}

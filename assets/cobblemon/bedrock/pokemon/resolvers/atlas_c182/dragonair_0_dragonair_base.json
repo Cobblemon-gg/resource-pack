@@ -1,0 +1,49 @@
+{
+  "order": 1001,
+  "species": "cobblemon:dragonair",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0148_dragonair/dragonair_emissive.png",
+          "translucent": true
+        }
+      ],
+      "model": "cobblemon:atlas_c182_dragonair.geo",
+      "poser": "cobblemon:atlas_c182_dragonair",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0148_dragonair/dragonair.png",
+      "condition": "!q.has_aspect('1year') && !q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0148_dragonair/dragonair_emissive_shiny.png",
+          "translucent": true
+        }
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0148_dragonair/dragonair_shiny.png",
+      "condition": "!q.has_aspect('1year') && !q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0148_dragonair/dragonair_alpha.png"
+        }
+      ],
+      "condition": "!q.has_aspect('1year') && !q.has_aspect('plushie')"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_video_games_inteleon_base_inteleon', 'cry')"
+  },
+  "portraitScale": 2.3,
+  "portraitTranslation": [
+    -0.43,
+    3.56,
+    0
+  ],
+  "poses": {
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_video_games_inteleon_base_inteleon', 'sleep')"
+      ],
+      "poseName": "sleeping",
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_video_games_inteleon_base_inteleon', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_video_games_inteleon_base_inteleon', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_video_games_inteleon_base_inteleon', 'ground_walk')"
+      ],
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_video_games_inteleon_base_inteleon', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.5,
+  "profileTranslation": [
+    0,
+    1,
+    0
+  ],
+  "rootBone": "inteleon"
+}

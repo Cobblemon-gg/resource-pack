@@ -10,9 +10,39 @@
       "layers": []
     },
     {
-      "aspects": ["shiny"],
+      "aspects": [
+        "shiny"
+      ],
       "texture": "cobblemon:textures/pokemon/06_generation/yveltal/yveltal_shiny.png",
       "layers": []
+    },
+    {
+      "aspects": [],
+      "poser": "cobblemon:atlas_msd18_yveltal",
+      "model": "cobblemon:atlas_msd18_yveltal.geo",
+      "texture": "cobblemon:textures/pokemon/atlas_msd18/0717_yveltal/yveltal.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/atlas_msd18/0717_yveltal/yveltal_emissive.png",
+          "emissive": false
+        }
+      ],
+      "condition": "!q.has_aspect('anniversary') && !q.has_aspect('anniversary-aura1') && !q.has_aspect('anniversary-aura2') && !q.has_aspect('plushie') && !q.has_aspect('sweet-tooth') && !q.has_aspect('sweet-tooth-aura1') && !q.has_aspect('sweet-tooth-aura2')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/atlas_msd18/0717_yveltal/yveltal_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/atlas_msd18/0717_yveltal/yveltal_emissive_shiny.png",
+          "emissive": false
+        }
+      ],
+      "condition": "!q.has_aspect('anniversary') && !q.has_aspect('anniversary-aura1') && !q.has_aspect('anniversary-aura2') && !q.has_aspect('plushie') && !q.has_aspect('sweet-tooth') && !q.has_aspect('sweet-tooth-aura1') && !q.has_aspect('sweet-tooth-aura2')"
     }
   ]
 }

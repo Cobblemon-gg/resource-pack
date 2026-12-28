@@ -1,0 +1,51 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_halloween_2026_zarude_base_zarude', 'cry')"
+  },
+  "portraitScale": 1.19,
+  "portraitTranslation": [
+    -0.86,
+    2,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_halloween_2026_zarude_base_zarude', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_zarude_base_zarude', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_halloween_2026_zarude_base_zarude', 'ground_idle')",
+        "q.biped_walk(0.56, 0.5, 'leg_left', 'leg_right')",
+        "q.bimanual_swing(0.36, 0.3, 'arm_left', 'arm_right')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_zarude_base_zarude', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.38,
+  "profileTranslation": [
+    -0.05,
+    1.07,
+    0
+  ],
+  "rootBone": "zarude"
+}

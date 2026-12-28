@@ -1,0 +1,49 @@
+{
+  "order": 1109,
+  "species": "cobblemon:barbaracle",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "model": "cobblemon:atlas_c182_barbaracle.geo",
+      "poser": "cobblemon:atlas_c182_barbaracle",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0689_barbaracle/barbaracle.png",
+      "condition": "!q.has_aspect('mega') && !q.has_aspect('monochrome') && !q.has_aspect('monochrome-aura1') && !q.has_aspect('monochrome-aura2')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0689_barbaracle/barbaracle_shiny.png",
+      "condition": "!q.has_aspect('mega') && !q.has_aspect('monochrome') && !q.has_aspect('monochrome-aura1') && !q.has_aspect('monochrome-aura2')",
+      "layers": [
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0689_barbaracle/barbaracle_alpha.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('mega') && !q.has_aspect('monochrome') && !q.has_aspect('monochrome-aura1') && !q.has_aspect('monochrome-aura2')"
+    }
+  ]
+}

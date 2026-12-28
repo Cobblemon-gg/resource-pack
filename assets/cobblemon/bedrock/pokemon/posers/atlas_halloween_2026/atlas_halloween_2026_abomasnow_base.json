@@ -1,0 +1,88 @@
+{
+  "portraitScale": 0.6,
+  "portraitTranslation": [
+    0,
+    1,
+    0
+  ],
+  "profileScale": 0.6,
+  "profileTranslation": [
+    0,
+    1,
+    0
+  ],
+  "animations": {
+    "faint": "q.bedrock_primary('atlas_halloween_2026_abomasnow_base_abomasnow', 'faint', q.curve('one'))",
+    "cry": "q.bedrock_stateful('atlas_halloween_2026_abomasnow_base_abomasnow', 'cry')",
+    "physical": "q.bedrock_primary('atlas_halloween_2026_abomasnow_base_abomasnow', 'physical_attack', q.curve('symmetrical_wide'))",
+    "special": "q.bedrock_primary('atlas_halloween_2026_abomasnow_base_abomasnow', 'special_attack', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_abomasnow_base_abomasnow', 'battle_idle')"
+      ]
+    },
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": false,
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_abomasnow_base_abomasnow', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_abomasnow_base_abomasnow', 'ground_walk')"
+      ]
+    },
+    "sleeping": {
+      "poseName": "sleeping",
+      "transformTicks": 10,
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_abomasnow_base_abomasnow', 'sleep')"
+      ]
+    },
+    "swimming": {
+      "poseName": "swimming",
+      "transformTicks": 10,
+      "poseTypes": [
+        "SWIM"
+      ],
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_abomasnow_base_abomasnow', 'ground_walk')"
+      ]
+    },
+    "floating": {
+      "poseName": "floating",
+      "transformTicks": 10,
+      "poseTypes": [
+        "FLOAT"
+      ],
+      "animations": [
+        "q.bedrock('atlas_halloween_2026_abomasnow_base_abomasnow', 'ground_idle')"
+      ]
+    }
+  },
+  "rootBone": "abomasnow"
+}

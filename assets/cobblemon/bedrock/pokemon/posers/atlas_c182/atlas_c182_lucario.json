@@ -1,0 +1,96 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_lucario', 'cry')"
+  },
+  "portraitScale": 2,
+  "portraitTranslation": [
+    -0.34,
+    2.88,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_lucario', 'battle_idle')",
+        "q.bedrock('atlas_c182_lucario', 'battle_idle_aura_left')",
+        "q.bedrock('atlas_c182_lucario', 'battle_idle_aura_right')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_lucario', 'blink')",
+        "q.bedrock_quirk('atlas_c182_lucario', 'battle_quirk')"
+      ]
+    },
+    "running": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_lucario', 'ground_walk')"
+      ],
+      "condition": "q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_lucario', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_lucario', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_lucario', 'sleep_quirk')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_lucario', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_lucario', 'blink')",
+        "q.bedrock_quirk('atlas_c182_lucario', q.array('idle_quirk','idle_quirk2'))"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_lucario', 'ground_walk')"
+      ],
+      "condition": "!q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_lucario', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.46,
+  "profileTranslation": [
+    0,
+    1.04,
+    0
+  ],
+  "rootBone": "lucario"
+}

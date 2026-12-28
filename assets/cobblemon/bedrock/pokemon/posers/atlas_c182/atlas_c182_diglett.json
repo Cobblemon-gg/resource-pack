@@ -1,0 +1,85 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_diglett', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_diglett', 'faint', q.curve('one'))",
+    "physical": "q.bedrock_primary('atlas_c182_diglett', 'physical', q.curve('symmetrical'))",
+    "recoil": "q.bedrock_stateful('atlas_c182_diglett', 'recoil')"
+  },
+  "portraitScale": 1.8,
+  "portraitTranslation": [
+    -0.06,
+    -0.86,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('body2', 1, 1, 10, -10, 0, 0)",
+        "q.look('body', 1, 1, 0, 0, 45, -45)",
+        "q.bedrock('atlas_c182_diglett', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_diglett', 'blink')",
+        "q.bedrock_quirk('atlas_c182_diglett', 'quirk_idle')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_diglett', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_diglett', 'quirk_idle')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('body2', 1, 1, 10, -10, 0, 0)",
+        "q.look('body', 1, 1, 0, 0, 45, -45)",
+        "q.bedrock('atlas_c182_diglett', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_diglett', 'blink')",
+        "q.bedrock_quirk('atlas_c182_diglett', 'quirk_idle')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('body2', 1, 1, 10, -10, 0, 0)",
+        "q.bedrock('atlas_c182_diglett', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_diglett', 'blink')",
+        "q.bedrock_quirk('atlas_c182_diglett', 'quirk_idle')"
+      ]
+    }
+  },
+  "profileScale": 0.9,
+  "profileTranslation": [
+    0.0,
+    0.35,
+    0
+  ],
+  "rootBone": "diglett"
+}

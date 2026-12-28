@@ -1,0 +1,164 @@
+{
+  "animations": {
+    "animation.atlas_c182_minior.blink": {
+      "animation_length": 0.1667,
+      "bones": {
+        "eyes_blink_ditto": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              -0.1
+            ],
+            "0.1667": {
+              "post": [
+                0,
+                0,
+                0
+              ],
+              "pre": [
+                0,
+                0,
+                -0.1
+              ]
+            }
+          }
+        },
+        "eyes_ditto": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0.1
+            ],
+            "0.1667": {
+              "post": [
+                0,
+                0,
+                0
+              ],
+              "pre": [
+                0,
+                0,
+                0.1
+              ]
+            }
+          }
+        }
+      }
+    },
+    "animation.atlas_c182_minior.ditto": {
+      "bones": {
+        "face": {
+          "scale": 0
+        },
+        "face_ditto": {
+          "position": [
+            0,
+            0,
+            -0.1
+          ]
+        }
+      },
+      "loop": true
+    },
+    "animation.atlas_c182_minior.ground_idle_core": {
+      "animation_length": 4,
+      "bones": {
+        "body": {
+          "position": [
+            "-3*math.sin(q.anim_time*90*0.5*4)",
+            "3-2*math.sin(q.anim_time*90*4)",
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            "-2*math.abs(query.anim_time*90/2)"
+          ]
+        },
+        "eye_left": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "eye_right": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "face": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            "2*math.abs(query.anim_time*90/2)"
+          ]
+        },
+        "shell": {
+          "scale": 0
+        }
+      },
+      "loop": true
+    },
+    "animation.atlas_c182_minior.ground_idle_meteor": {
+      "animation_length": 8,
+      "bones": {
+        "body": {
+          "position": [
+            "-2*math.sin(q.anim_time*90*0.5*2)",
+            "3-1*math.sin(q.anim_time*90*2)",
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            "-2*math.abs(query.anim_time*90/4)"
+          ]
+        },
+        "eye_left": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "eye_right": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "eyes": {
+          "scale": 0
+        },
+        "face": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "locator_item_hat": {
+          "scale": 1.1
+        }
+      },
+      "loop": true
+    }
+  },
+  "format_version": "1.8.0"
+}

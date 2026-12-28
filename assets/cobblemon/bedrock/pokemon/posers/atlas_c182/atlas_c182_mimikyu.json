@@ -1,0 +1,74 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_mimikyu', 'cry')",
+    "physical": "q.bedrock_primary('atlas_c182_mimikyu', 'physical', q.curve('symmetrical_wide'))",
+    "recoil": "q.bedrock_stateful('atlas_c182_mimikyu', 'recoil')"
+  },
+  "portraitScale": 2.5,
+  "portraitTranslation": [
+    0,
+    -2.3,
+    0
+  ],
+  "poses": {
+    "shoulder-left": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_mimikyu', 'shoulder_left')"
+      ],
+      "poseTypes": [
+        "SHOULDER_LEFT"
+      ]
+    },
+    "shoulder-right": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_mimikyu', 'shoulder_right')"
+      ],
+      "poseTypes": [
+        "SHOULDER_RIGHT"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_mimikyu', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_mimikyu', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_mimikyu', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ]
+    }
+  },
+  "profileScale": 0.8,
+  "profileTranslation": [
+    0,
+    0.5,
+    0
+  ],
+  "rootBone": "mimikyu"
+}

@@ -1,0 +1,35 @@
+{
+  "order": 1000,
+  "species": "cobblemon:froakie",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [],
+      "model": "cobblemon:atlas_c182_froakie.geo",
+      "poser": "cobblemon:atlas_c182_froakie",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0656_froakie/froakie.png",
+      "condition": "!q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0656_froakie/froakie_shiny.png",
+      "layers": [],
+      "condition": "!q.has_aspect('plushie')"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0656_froakie/froakie_alpha.png"
+        }
+      ],
+      "condition": "!q.has_aspect('plushie')"
+    }
+  ]
+}

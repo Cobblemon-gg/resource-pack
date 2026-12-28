@@ -1,0 +1,73 @@
+{
+  "order": 1020,
+  "species": "cobblemon:eternatus",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0890_eternatus/eternatus_emissive.png",
+          "translucent": true
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0890_eternatus/eternatus_transparency.png",
+          "translucent": true,
+          "translucent_cull": true
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "model": "cobblemon:atlas_c182_eternatus.geo",
+      "poser": "cobblemon:atlas_c182_eternatus",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0890_eternatus/eternatus.png",
+      "condition": "!q.has_aspect('greek-2026') && !q.has_aspect('greek-2026-aura1') && !q.has_aspect('greek-2026-aura2') && !q.has_aspect('molten') && !q.has_aspect('video-games') && !q.has_aspect('video-games-aura1') && !q.has_aspect('video-games-aura2')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0890_eternatus/eternatus_emissive.png",
+          "translucent": true
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0890_eternatus/eternatus_transparency.png",
+          "translucent": true,
+          "translucent_cull": true
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0890_eternatus/eternatus_shiny.png",
+      "condition": "!q.has_aspect('greek-2026') && !q.has_aspect('greek-2026-aura1') && !q.has_aspect('greek-2026-aura2') && !q.has_aspect('molten') && !q.has_aspect('video-games') && !q.has_aspect('video-games-aura1') && !q.has_aspect('video-games-aura2')"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0890_eternatus/eternatus_alpha.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('greek-2026') && !q.has_aspect('greek-2026-aura1') && !q.has_aspect('greek-2026-aura2') && !q.has_aspect('molten') && !q.has_aspect('video-games') && !q.has_aspect('video-games-aura1') && !q.has_aspect('video-games-aura2')"
+    }
+  ]
+}

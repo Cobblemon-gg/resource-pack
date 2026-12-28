@@ -1,0 +1,72 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_halloween_2026_delphox_base_delphox', 'cry')"
+  },
+  "portraitScale": 2.18,
+  "portraitTranslation": [
+    -0.37,
+    3.84,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_halloween_2026_delphox_base_delphox', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseName": "battle-standing",
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_delphox_base_delphox', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_halloween_2026_delphox_base_delphox', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_delphox_base_delphox', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_halloween_2026_delphox_base_delphox', 'ground_walk')"
+      ],
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_halloween_2026_delphox_base_delphox', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "wand"
+        }
+      ]
+    }
+  },
+  "profileScale": 0.37,
+  "profileTranslation": [
+    0,
+    1.22,
+    0
+  ],
+  "rootBone": "delphox"
+}

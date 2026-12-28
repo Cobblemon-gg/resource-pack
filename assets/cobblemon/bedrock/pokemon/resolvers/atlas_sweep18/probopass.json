@@ -12,13 +12,15 @@
           "name": "alpha_eyes",
           "enabled": false
         }
-      ]
+      ],
+      "condition": "!q.has_aspect('elemental') && !q.has_aspect('elemental-aura1') && !q.has_aspect('elemental-aura2') && !q.has_aspect('steampunk') && !q.has_aspect('steampunk-aura1') && !q.has_aspect('steampunk-aura2')"
     },
     {
       "aspects": [
         "shiny"
       ],
-      "texture": "cobblemon:textures/pokemon/atlas_sweep18/0476_probopass/probopass_shiny.png"
+      "texture": "cobblemon:textures/pokemon/atlas_sweep18/0476_probopass/probopass_shiny.png",
+      "condition": "!q.has_aspect('elemental') && !q.has_aspect('elemental-aura1') && !q.has_aspect('elemental-aura2') && !q.has_aspect('steampunk') && !q.has_aspect('steampunk-aura1') && !q.has_aspect('steampunk-aura2')"
     },
     {
       "aspects": [
@@ -30,7 +32,8 @@
           "texture": "cobblemon:textures/pokemon/atlas_sweep18/0476_probopass/probopass_alpha.png",
           "emissive": true
         }
-      ]
+      ],
+      "condition": "!q.has_aspect('elemental') && !q.has_aspect('elemental-aura1') && !q.has_aspect('elemental-aura2') && !q.has_aspect('steampunk') && !q.has_aspect('steampunk-aura1') && !q.has_aspect('steampunk-aura2')"
     }
   ]
 }

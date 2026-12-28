@@ -1,0 +1,70 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_christmas2026_garganacl_base_garganacl', 'cry')"
+  },
+  "portraitScale": 2.6,
+  "portraitTranslation": [
+    -0.4,
+    3.0,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_christmas2026_garganacl_base_garganacl', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_christmas2026_garganacl_base_garganacl', 'blink')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_christmas2026_garganacl_base_garganacl', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_christmas2026_garganacl_base_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.bedrock('atlas_christmas2026_garganacl_base_garganacl', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_christmas2026_garganacl_base_garganacl', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.bedrock('atlas_christmas2026_garganacl_base_garganacl', 'ground_walk')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_christmas2026_garganacl_base_garganacl', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.45,
+  "profileTranslation": [
+    0.0,
+    1.0,
+    0
+  ],
+  "rootBone": "garganacl"
+}

@@ -1,0 +1,61 @@
+{
+  "order": 1104,
+  "species": "cobblemon:lycanroc",
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "name": "aura",
+          "enabled": false
+        },
+        {
+          "name": "glow",
+          "enabled": false
+        }
+      ],
+      "model": "cobblemon:atlas_c182_lycanroc_midday.geo",
+      "poser": "cobblemon:atlas_c182_lycanroc_midday",
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0745_lycanroc/lycanroc_midday.png",
+      "condition": "!q.has_aspect('halloween-2026') && !q.has_aspect('halloween-2026-aura1') && !q.has_aspect('halloween-2026-aura2') && !q.has_aspect('lunar-new-year') && !q.has_aspect('world-cup') && !q.has_aspect('world-cup-aura1') && !q.has_aspect('world-cup-aura2')"
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "layers": [
+        {
+          "name": "aura",
+          "enabled": false
+        },
+        {
+          "name": "glow",
+          "enabled": false
+        }
+      ],
+      "texture": "cobblemon:textures/atlas_c182/pokemon/0745_lycanroc/lycanroc_midday_shiny.png",
+      "condition": "!q.has_aspect('halloween-2026') && !q.has_aspect('halloween-2026-aura1') && !q.has_aspect('halloween-2026-aura2') && !q.has_aspect('lunar-new-year') && !q.has_aspect('world-cup') && !q.has_aspect('world-cup-aura1') && !q.has_aspect('world-cup-aura2')"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/atlas_c182/pokemon/0745_lycanroc/lycanroc_midday_alpha.png"
+        },
+        {
+          "name": "aura",
+          "enabled": false
+        },
+        {
+          "name": "glow",
+          "enabled": false
+        }
+      ],
+      "condition": "!q.has_aspect('halloween-2026') && !q.has_aspect('halloween-2026-aura1') && !q.has_aspect('halloween-2026-aura2') && !q.has_aspect('lunar-new-year') && !q.has_aspect('world-cup') && !q.has_aspect('world-cup-aura1') && !q.has_aspect('world-cup-aura2')"
+    }
+  ]
+}

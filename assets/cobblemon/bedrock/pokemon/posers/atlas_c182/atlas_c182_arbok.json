@@ -1,0 +1,95 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_arbok', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_arbok', 'faint', q.curve('one'))",
+    "recoil": "q.bedrock_stateful('atlas_c182_arbok', 'recoil')"
+  },
+  "portraitScale": 1.83,
+  "portraitTranslation": [
+    -1.19,
+    1.67,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_arbok', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_arbok', 'blink')",
+        "q.bedrock_quirk('atlas_c182_arbok', 'quirk')"
+      ]
+    },
+    "running": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_arbok', 'ground_run')"
+      ],
+      "condition": "q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_arbok', 'blink')",
+        "q.bedrock_quirk('atlas_c182_arbok', 'quirk')"
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_arbok', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_arbok', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "PORTRAIT",
+        "PROFILE",
+        "FLOAT",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_arbok', 'blink')",
+        "q.bedrock_quirk('atlas_c182_arbok', 'quirk')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_c182_arbok', 'ground_walk')"
+      ],
+      "condition": "!q.is_sprinting",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_arbok', 'blink')",
+        "q.bedrock_quirk('atlas_c182_arbok', 'quirk')"
+      ]
+    }
+  },
+  "profileScale": 0.64,
+  "profileTranslation": [
+    0,
+    0.78,
+    0
+  ],
+  "rootBone": "arbok"
+}

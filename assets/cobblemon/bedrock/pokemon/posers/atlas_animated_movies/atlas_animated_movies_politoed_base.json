@@ -1,0 +1,70 @@
+{
+  "portraitScale": 1.83,
+  "portraitTranslation": [
+    -0.16,
+    0.14,
+    0
+  ],
+  "poses": {
+    "float": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_animated_movies_politoed', 'water_idle')"
+      ],
+      "poseTypes": [
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_animated_movies_politoed', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_animated_movies_politoed', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_animated_movies_politoed', 'blink')"
+      ]
+    },
+    "swim": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_animated_movies_politoed', 'water_swim')"
+      ],
+      "poseTypes": [
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_animated_movies_politoed', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_animated_movies_politoed', 'ground_idle')",
+        "q.bimanual_swing(1, 0.8, 'left_arm', 'right_arm')",
+        "q.biped_walk(1, 0.8, 'left_thigh', 'right_thigh')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_animated_movies_politoed', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.84,
+  "profileTranslation": [
+    0,
+    0.39,
+    0
+  ],
+  "rootBone": "politoed"
+}

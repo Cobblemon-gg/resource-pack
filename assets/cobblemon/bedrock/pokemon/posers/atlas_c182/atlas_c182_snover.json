@@ -1,0 +1,50 @@
+{
+  "animations": {},
+  "portraitScale": 1.32,
+  "portraitTranslation": [
+    -0.06,
+    0.11,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('torso', 0.2, 0.1)",
+        "q.look('torso2', 0.2, 0.1)",
+        "q.bedrock('atlas_c182_snover', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_snover', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('torso', 0.2, 0.1)",
+        "q.look('torso2', 0.2, 0.1)",
+        "q.bedrock('atlas_c182_snover', 'ground_idle')",
+        "q.biped_walk(0.66, 0.4, 'foot_left', 'foot_right')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_snover', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.73,
+  "profileTranslation": [
+    -0.01,
+    0.64,
+    0
+  ],
+  "rootBone": "snover"
+}

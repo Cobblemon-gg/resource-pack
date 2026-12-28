@@ -1,0 +1,148 @@
+{
+  "rootBone": "golurk",
+  "portraitScale": 3.0,
+  "portraitTranslation": [
+    -0.3,
+    5.4,
+    0
+  ],
+  "profileScale": 0.4,
+  "profileTranslation": [
+    0,
+    1.15,
+    0
+  ],
+  "firstPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.45,
+      0
+    ],
+    "seat_2": [
+      0,
+      0.45,
+      0
+    ],
+    "seat_3": [
+      0,
+      0.45,
+      0
+    ]
+  },
+  "thirdPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.4,
+      0.5
+    ],
+    "seat_1_reverse": [
+      0,
+      0.4,
+      0.5
+    ],
+    "seat_2": [
+      0,
+      0.4,
+      0.5
+    ],
+    "seat_2_reverse": [
+      0,
+      0.4,
+      0.5
+    ],
+    "seat_3": [
+      0,
+      0.4,
+      0.5
+    ],
+    "seat_3_reverse": [
+      0,
+      0.4,
+      0.5
+    ]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [
+      0,
+      0.4,
+      0.5
+    ],
+    "seat_1_reverse": [
+      0,
+      0.4,
+      0.5
+    ],
+    "seat_2": [
+      0,
+      0.4,
+      0.5
+    ],
+    "seat_2_reverse": [
+      0,
+      0.4,
+      0.5
+    ],
+    "seat_3": [
+      0,
+      0.4,
+      0.5
+    ],
+    "seat_3_reverse": [
+      0,
+      0.4,
+      0.5
+    ]
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_legacy_golurk', 'cry')",
+    "faint": "q.bedrock_primary('atlas_c182_legacy_golurk', 'faint', q.curve('one'))"
+  },
+  "poses": {
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "HOVER",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "transformTicks": 20,
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_legacy_golurk', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_legacy_golurk', 'ground_idle')"
+      ]
+    },
+    "walk": {
+      "poseName": "walk",
+      "poseTypes": [
+        "WALK",
+        "SWIM",
+        "FLY"
+      ],
+      "transformTicks": 20,
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_legacy_golurk', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('atlas_c182_legacy_golurk', 'ground_walk')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "transformTicks": 20,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "animations": [
+        "q.bedrock('atlas_c182_legacy_golurk', 'sleep')"
+      ]
+    }
+  }
+}

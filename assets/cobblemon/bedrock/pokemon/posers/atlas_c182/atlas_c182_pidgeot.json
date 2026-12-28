@@ -1,0 +1,459 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_pidgeot', 'cry')",
+    "recoil": "q.bedrock_stateful('atlas_c182_pidgeot', 'recoil')",
+    "special": "q.bedrock_primary('atlas_c182_pidgeot', 'special', q.curve('symmetrical'))"
+  },
+  "firstPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.45,
+      0
+    ]
+  },
+  "portraitScale": 1.93,
+  "portraitTranslation": [
+    -0.63,
+    1.22,
+    0
+  ],
+  "poses": {
+    "air-sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_pidgeot', 'air_sleep')"
+      ],
+      "condition": "q.is_flying",
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": true,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_closed_right"
+        }
+      ]
+    },
+    "battle-sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_pidgeot', 'battle_sleep')"
+      ],
+      "condition": "!q.is_flying",
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_right"
+        }
+      ]
+    },
+    "battle-standing": {
+      "animations": [
+        "q.look('neck2', 1, 1, 12.5, -15, 10, -10)",
+        "q.look('head_ai', 1, 1, 1, -7.5, 2.5, -2.5)",
+        "q.look('hair3', -1, 1, 10, -20, 0, 0)",
+        "q.bedrock('atlas_c182_pidgeot', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('atlas_c182_pidgeot', 'battle_cry', q.curve('symmetrical_wide'))"
+      },
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pidgeot', 'blink')"
+      ]
+    },
+    "fly": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.bedrock('atlas_c182_pidgeot', 'air_fly')"
+      ],
+      "condition": "!q.is_ridden",
+      "poseTypes": [
+        "FLY",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pidgeot', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": true,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_closed_right"
+        }
+      ]
+    },
+    "glide": {
+      "animations": [
+        "q.look('neck2', 1, 1, 12.5, -15, 10, -10)",
+        "q.look('head_ai', 1, 1, 1, -7.5, 2.5, -2.5)",
+        "q.look('hair3', -1, 1, 10, -20, 0, 0)",
+        "q.bedrock('atlas_c182_pidgeot', 'air_glide')",
+        {
+          "animation": "q.bedrock('atlas_c182_pidgeot', 'ride_air_glide')",
+          "condition": "q.is_ridden"
+        },
+        {
+          "animation": "q.bedrock('atlas_c182_pidgeot', 'ride_dive')",
+          "condition": "q.is_ridden"
+        }
+      ],
+      "condition": "q.is_gliding",
+      "isBattle": false,
+      "poseTypes": [
+        "FLY"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pidgeot', 'blink')"
+      ]
+    },
+    "hover": {
+      "animations": [
+        "q.pitch_tilt('body')",
+        "q.look('neck2', 1, 1, 12.5, -15, 10, -10)",
+        "q.look('head_ai', 1, 1, 1, -7.5, 2.5, -2.5)",
+        "q.look('hair3', -1, 1, 10, -20, 0, 0)",
+        "q.bedrock('atlas_c182_pidgeot', 'air_idle')"
+      ],
+      "condition": "!q.is_ridden",
+      "poseTypes": [
+        "HOVER",
+        "FLOAT"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pidgeot', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": true,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_closed_right"
+        }
+      ]
+    },
+    "mount_fly": {
+      "animations": [
+        "q.look('neck2', 1, 1, 12.5, -15, 10, -10)",
+        "q.look('head_ai', 1, 1, 1, -7.5, 2.5, -2.5)",
+        "q.look('hair3', -1, 1, 10, -20, 0, 0)",
+        "q.bedrock('atlas_c182_pidgeot', 'ride_air_fly')",
+        "q.bedrock('atlas_c182_pidgeot', 'mount_air_fly')"
+      ],
+      "condition": "!q.is_gliding && q.is_ridden && q.has_entity",
+      "poseTypes": [
+        "FLY"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pidgeot', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": true,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_closed_right"
+        }
+      ]
+    },
+    "mount_hovering": {
+      "animations": [
+        "q.look('neck2', 1, 1, 12.5, -15, 10, -10)",
+        "q.look('head_ai', 1, 1, 1, -7.5, 2.5, -2.5)",
+        "q.look('hair3', -1, 1, 10, -20, 0, 0)",
+        "q.bedrock('atlas_c182_pidgeot', 'ride_air_idle')",
+        "q.bedrock('atlas_c182_pidgeot', 'mount_air_idle')"
+      ],
+      "condition": "!q.is_gliding && q.is_ridden && q.has_entity",
+      "poseTypes": [
+        "HOVER"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pidgeot', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": true,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_closed_right"
+        }
+      ]
+    },
+    "mount_idle": {
+      "animations": [
+        "q.look('neck2', 1, 1, 12.5, -15, 10, -10)",
+        "q.look('head_ai', 1, 1, 1, -7.5, 2.5, -2.5)",
+        "q.look('hair3', -1, 1, 10, -20, 0, 0)",
+        "q.bedrock('atlas_c182_pidgeot', 'mount_ground_idle')"
+      ],
+      "condition": "q.has_entity && q.is_ridden && !q.in_air",
+      "isBattle": false,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pidgeot', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_right"
+        }
+      ]
+    },
+    "mount_walk": {
+      "animations": [
+        "q.look('neck2', 1, 1, 12.5, -15, 10, -10)",
+        "q.look('head_ai', 1, 1, 1, -7.5, 2.5, -2.5)",
+        "q.look('hair3', -1, 1, 10, -20, 0, 0)",
+        "q.bedrock('atlas_c182_pidgeot', 'ride_ground_walk')",
+        "q.bedrock('atlas_c182_pidgeot', 'mount_ground_walk')"
+      ],
+      "condition": "q.is_ridden && !q.is_air && q.has_entity",
+      "isBattle": false,
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pidgeot', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_right"
+        }
+      ]
+    },
+    "sleep": {
+      "animations": [
+        "q.bedrock('atlas_c182_pidgeot', 'sleep')"
+      ],
+      "condition": "!q.is_flying",
+      "isBattle": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('atlas_c182_dummy', 'cry')"
+      },
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_right"
+        }
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('neck2', 1, 1, 12.5, -15, 10, -10)",
+        "q.look('head_ai', 1, 1, 1, -7.5, 2.5, -2.5)",
+        "q.look('hair3', -1, 1, 10, -20, 0, 0)",
+        "q.bedrock('atlas_c182_pidgeot', 'ground_idle')"
+      ],
+      "condition": "!q.is_ridden",
+      "isBattle": false,
+      "poseTypes": [
+        "PORTRAIT",
+        "PROFILE",
+        "STAND",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pidgeot', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_right"
+        }
+      ]
+    },
+    "walk": {
+      "animations": [
+        "q.look('neck2', 1, 1, 12.5, -15, 10, -10)",
+        "q.look('head_ai', 1, 1, 1, -7.5, 2.5, -2.5)",
+        "q.look('hair3', -1, 1, 10, -20, 0, 0)",
+        "q.bedrock('atlas_c182_pidgeot', 'ground_walk')"
+      ],
+      "condition": "!q.is_ridden",
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_pidgeot', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "isVisible": false,
+          "part": "wing_open_left"
+        },
+        {
+          "isVisible": false,
+          "part": "wing_open_right"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_left"
+        },
+        {
+          "isVisible": true,
+          "part": "wing_closed_right"
+        }
+      ]
+    }
+  },
+  "profileScale": 0.75,
+  "profileTranslation": [
+    0,
+    0.62,
+    0
+  ],
+  "rootBone": "pidgeot",
+  "thirdPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.4,
+      1
+    ],
+    "seat_1_reverse": [
+      0,
+      0.4,
+      1
+    ],
+    "seat_2": [
+      0,
+      0.4,
+      1
+    ],
+    "seat_2_reverse": [
+      0,
+      0.4,
+      1
+    ]
+  }
+}

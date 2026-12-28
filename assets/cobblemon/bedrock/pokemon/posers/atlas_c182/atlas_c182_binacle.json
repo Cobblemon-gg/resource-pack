@@ -1,0 +1,50 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_c182_binacle', 'cry')"
+  },
+  "portraitScale": 1.14,
+  "portraitTranslation": [
+    -0.1,
+    0.53,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "animations": [
+        "q.look('head_ai_left')",
+        "q.look('head_ai_right')",
+        "q.bedrock('atlas_c182_binacle', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_binacle', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai_left')",
+        "q.look('head_ai_right')",
+        "q.bedrock('atlas_c182_binacle', 'ground_idle')"
+      ],
+      "poseTypes": [
+        "WALK"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_c182_binacle', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.64,
+  "profileTranslation": [
+    -0.01,
+    0.8,
+    0
+  ],
+  "rootBone": "binacle"
+}

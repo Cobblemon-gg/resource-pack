@@ -1,0 +1,65 @@
+{
+  "animations": {
+    "cry": "q.bedrock_stateful('atlas_boutique_swampert_drowned_titan_base', 'cry')"
+  },
+  "portraitScale": 1.39,
+  "portraitTranslation": [
+    -0.84,
+    1.25,
+    0
+  ],
+  "poses": {
+    "battle-standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_boutique_swampert_drowned_titan_base', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_boutique_swampert_drowned_titan_base', 'blink')"
+      ]
+    },
+    "standing": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_boutique_swampert_drowned_titan_base', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE",
+        "NONE"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_boutique_swampert_drowned_titan_base', 'blink')"
+      ]
+    },
+    "walking": {
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('atlas_boutique_swampert_drowned_titan_base', 'ground_idle')",
+        "q.biped_walk(0.45, 0.66, 'leg_left2', 'leg_right2')",
+        "q.bimanual_swing(0.45, 0.25, 'arms', 'chest')"
+      ],
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('atlas_boutique_swampert_drowned_titan_base', 'blink')"
+      ]
+    }
+  },
+  "profileScale": 0.48,
+  "profileTranslation": [
+    0,
+    0.96,
+    0
+  ],
+  "rootBone": "swampert"
+}
